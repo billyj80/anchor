@@ -1592,7 +1592,7 @@
   "@historyEditedJustNow": {
     "description": "Under “Current version”: the note was changed less than a minute ago."
   },
-  "historyEditedMinutesAgo": "{count, plural, =1{Edytowano 1 min temu} other{Edytowano {count} min temu}}",
+  "historyEditedMinutesAgo": "{count, plural, =1{Edytowano 1 min temu} few{Edytowano {count} min temu} many{Edytowano {count} min temu} other{Edytowano {count} min temu}}",
   "@historyEditedMinutesAgo": {
     "description": "Under “Current version”: how many minutes ago the note was changed. “min” is short for minutes."
   },
@@ -1796,7 +1796,7 @@
   "@attachmentNoteNotSaved": {
     "description": "Read by screen readers when files were dropped on a new note that couldn’t be saved."
   },
-  "attachmentSomeFailed": "{total, plural, =1{Nie udało się przesłać {failed} z 1 pliku} other{Nie udało się przesłać {failed} z {total} plików}}",
+  "attachmentSomeFailed": "{total, plural, =1{Nie udało się przesłać {failed} z 1 pliku} few{Nie udało się przesłać {failed} z {total} plików} many{Nie udało się przesłać {failed} z {total} plików} other{Nie udało się przesłać {failed} z {total} plików}}",
   "@attachmentSomeFailed": {
     "description": "Error message when some of several files couldn’t be uploaded. {failed} is how many failed; {total} is how many were sent."
   },
@@ -2088,7 +2088,7 @@
   "@importErrorUnreachable": {
     "description": "Error under the import progress bar when the server can’t be reached before any note was saved. It has a Try again button."
   },
-  "importErrorUnreachableStopped": "{total, plural, =1{Nie udało się połączyć z serwerem. Import zatrzymał się na {done} z 1 notatki; wcześniejsze notatki są zapisane.} other{Nie udało się połączyć z serwerem. Import zatrzymał się na {done} z {total} notatek; wcześniejsze notatki są zapisane.}}",
+  "importErrorUnreachableStopped": "{total, plural, =1{Nie udało się połączyć z serwerem. Import zatrzymał się na {done} z 1 notatki; wcześniejsze notatki są zapisane.} few{Nie udało się połączyć z serwerem. Import zatrzymał się na {done} z {total} notatek; wcześniejsze notatki są zapisane.} many{Nie udało się połączyć z serwerem. Import zatrzymał się na {done} z {total} notatek; wcześniejsze notatki są zapisane.} other{Nie udało się połączyć z serwerem. Import zatrzymał się na {done} z {total} notatek; wcześniejsze notatki są zapisane.}}",
   "@importErrorUnreachableStopped": {
     "description": "Error under the import progress bar when the server can’t be reached partway. {done} is how many notes were saved, {total} how many there are. It has a Try again button that goes on from there. Give every plural form your language needs."
   },
@@ -2096,11 +2096,11 @@
   "@importErrorFailed": {
     "description": "Error under the import progress bar when the server turns the import down before any note was saved. It has a Try again button."
   },
-  "importErrorFailedStopped": "{total, plural, =1{Nie udało się zaimportować notatek. Import zatrzymał się na {done} z 1 notatki; wcześniejsze notatki są zapisane.} other{Nie udało się zaimportować notatek. Import zatrzymał się na {done} z {total} notatek; wcześniejsze notatki są zapisane.}}",
+  "importErrorFailedStopped": "{total, plural, =1{Nie udało się zaimportować notatek. Import zatrzymał się na {done} z 1 notatki; wcześniejsze notatki są zapisane.} few{Nie udało się zaimportować notatek. Import zatrzymał się na {done} z {total} notatek; wcześniejsze notatki są zapisane.} many{Nie udało się zaimportować notatek. Import zatrzymał się na {done} z {total} notatek; wcześniejsze notatki są zapisane.} other{Nie udało się zaimportować notatek. Import zatrzymał się na {done} z {total} notatek; wcześniejsze notatki są zapisane.}}",
   "@importErrorFailedStopped": {
     "description": "Error under the import progress bar when the server turns the import down partway. {done} is how many notes were saved, {total} how many there are. Give every plural form your language needs."
   },
-  "importErrorAttachmentsStopped": "{total, plural, =1{Nie udało się połączyć z serwerem. Import zatrzymał się na {done} z 1 załącznika; notatki i wcześniejsze załączniki są zapisane.} other{Nie udało się połączyć z serwerem. Import zatrzymał się na {done} z {total} załączników; notatki i wcześniejsze załączniki są zapisane.}}",
+  "importErrorAttachmentsStopped": "{total, plural, =1{Nie udało się połączyć z serwerem. Import zatrzymał się na {done} z 1 załącznika; notatki i wcześniejsze załączniki są zapisane.} few{Nie udało się połączyć z serwerem. Import zatrzymał się na {done} z {total} załączników; notatki i wcześniejsze załączniki są zapisane.} many{Nie udało się połączyć z serwerem. Import zatrzymał się na {done} z {total} załączników; notatki i wcześniejsze załączniki są zapisane.} other{Nie udało się połączyć z serwerem. Import zatrzymał się na {done} z {total} załączników; notatki i wcześniejsze załączniki są zapisane.}}",
   "@importErrorAttachmentsStopped": {
     "description": "Error under the import progress bar when the server can’t be reached while attachments upload. {done} is how many attachments are done, {total} how many there are. It has a Try again button that goes on from there. Give every plural form your language needs."
   },
@@ -2116,19 +2116,19 @@
   "@importReportImportedWithIssues": {
     "description": "Heading of the import result when some items had problems. {count} is the number of notes imported, {issues} the number of notes and files that need a look."
   },
-  "importReportCreated": "{count, plural, other{Zaimportowane: <b>{count}</b>}}",
+  "importReportCreated": "{count, plural, few{Zaimportowane: <b>{count}</b>} many{Zaimportowane: <b>{count}</b>} one{Zaimportowane: <b>{count}</b>} other{Zaimportowane: <b>{count}</b>}}",
   "@importReportCreated": {
     "description": "Small label in the import result: the number of notes imported. Keep <b> and </b> around the number; it shows in bold. English uses one form; add the plural forms your language needs. Short."
   },
-  "importReportRemapped": "{count, plural, other{Zaimportowane jako kopie: <b>{count}</b>}}",
+  "importReportRemapped": "{count, plural, few{Zaimportowane jako kopie: <b>{count}</b>} many{Zaimportowane jako kopie: <b>{count}</b>} one{Zaimportowane jako kopie: <b>{count}</b>} other{Zaimportowane jako kopie: <b>{count}</b>}}",
   "@importReportRemapped": {
     "description": "Small label in the import result: the number of notes imported as copies because the same note was already in the account. Keep <b> and </b> around the number. English uses one form; add the plural forms your language needs. Short."
   },
-  "importReportSkipped": "{count, plural, other{Już istniejące: <b>{count}</b>}}",
+  "importReportSkipped": "{count, plural, few{Już istniejące: <b>{count}</b>} many{Już istniejące: <b>{count}</b>} one{Już istniejące: <b>{count}</b>} other{Już istniejące: <b>{count}</b>}}",
   "@importReportSkipped": {
     "description": "Small label in the import result: the number of notes left out because they were already in the account. Keep <b> and </b> around the number. English uses one form; add the plural forms your language needs. Short."
   },
-  "importReportFailed": "{count, plural, other{Nieudane: <b>{count}</b>}}",
+  "importReportFailed": "{count, plural, few{Nieudane: <b>{count}</b>} many{Nieudane: <b>{count}</b>} one{Nieudane: <b>{count}</b>} other{Nieudane: <b>{count}</b>}}",
   "@importReportFailed": {
     "description": "Small label in the import result: the number of notes that couldn’t be imported. Keep <b> and </b> around the number. English uses one form; add the plural forms your language needs. Short."
   },
@@ -2136,7 +2136,7 @@
   "@importReportAttachmentsUploaded": {
     "description": "Small label in the import result: the number of attachments uploaded. Keep <b> and </b> around the number. Give every plural form your language needs. Short."
   },
-  "importReportAttachmentsFailed": "{count, plural, =1{Nieudane załączniki: <b>{count}</b>} other{Nieudane załączniki: <b>{count}</b>}}",
+  "importReportAttachmentsFailed": "{count, plural, =1{Nieudane załączniki: <b>{count}</b>} few{Nieudane załączniki: <b>{count}</b>} many{Nieudane załączniki: <b>{count}</b>} other{Nieudane załączniki: <b>{count}</b>}}",
   "@importReportAttachmentsFailed": {
     "description": "Small label in the import result: the number of attachments that couldn’t be uploaded. Keep <b> and </b> around the number. Give every plural form your language needs. Short."
   },
@@ -2348,7 +2348,7 @@
       }
     }
   },
-  "notesPinFailed": "{count, plural, =1{Nie udało się przypiąć notatki} other{Nie udało się przypiąć notatek}}",
+  "notesPinFailed": "{count, plural, =1{Nie udało się przypiąć notatki} few{Nie udało się przypiąć notatek} many{Nie udało się przypiąć notatek} other{Nie udało się przypiąć notatek}}",
   "@notesPinFailed": {
     "description": "Error message when pinning notes failed, with a Try again button.",
     "placeholders": {
@@ -2358,7 +2358,7 @@
       }
     }
   },
-  "notesUnpinFailed": "{count, plural, =1{Nie udało się odpiąć notatki} other{Nie udało się odpiąć notatek}}",
+  "notesUnpinFailed": "{count, plural, =1{Nie udało się odpiąć notatki} few{Nie udało się odpiąć notatek} many{Nie udało się odpiąć notatek} other{Nie udało się odpiąć notatek}}",
   "@notesUnpinFailed": {
     "description": "Error message when unpinning notes failed, with a Try again button.",
     "placeholders": {
@@ -2368,7 +2368,7 @@
       }
     }
   },
-  "notesArchiveFailed": "{count, plural, =1{Nie udało się zarchiwizować notatki} other{Nie udało się zarchiwizować notatek}}",
+  "notesArchiveFailed": "{count, plural, =1{Nie udało się zarchiwizować notatki} few{Nie udało się zarchiwizować notatek} many{Nie udało się zarchiwizować notatek} other{Nie udało się zarchiwizować notatek}}",
   "@notesArchiveFailed": {
     "description": "Error message when moving notes to the archive failed, with a Try again button.",
     "placeholders": {
@@ -2378,7 +2378,7 @@
       }
     }
   },
-  "notesUnarchiveFailed": "{count, plural, =1{Nie udało się przywrócić notatki z archiwum} other{Nie udało się przywrócić notatek z archiwum}}",
+  "notesUnarchiveFailed": "{count, plural, =1{Nie udało się przywrócić notatki z archiwum} few{Nie udało się przywrócić notatek z archiwum} many{Nie udało się przywrócić notatek z archiwum} other{Nie udało się przywrócić notatek z archiwum}}",
   "@notesUnarchiveFailed": {
     "description": "Error message when moving notes out of the archive failed, with a Try again button.",
     "placeholders": {
@@ -2388,7 +2388,7 @@
       }
     }
   },
-  "notesDeleteFailed": "{count, plural, =1{Nie udało się usunąć notatki} other{Nie udało się usunąć notatek}}",
+  "notesDeleteFailed": "{count, plural, =1{Nie udało się usunąć notatki} few{Nie udało się usunąć notatek} many{Nie udało się usunąć notatek} other{Nie udało się usunąć notatek}}",
   "@notesDeleteFailed": {
     "description": "Error message when moving notes to the trash failed, with a Try again button.",
     "placeholders": {
@@ -2460,7 +2460,7 @@
       }
     }
   },
-  "notesTrashedMixed": "{owned, plural, =1{Przeniesiono 1 notatkę do kosza.} few{Przeniesiono {owned} notatki do kosza.} many{Przeniesiono {owned} notatek do kosza.} other{Przeniesiono {owned} notatki do kosza.}} {shared, plural, other{Usunięto z Twoich notatek: {shared}.}}",
+  "notesTrashedMixed": "{owned, plural, =1{Przeniesiono 1 notatkę do kosza.} few{Przeniesiono {owned} notatki do kosza.} many{Przeniesiono {owned} notatek do kosza.} other{Przeniesiono {owned} notatki do kosza.}} {shared, plural, few{Usunięto z Twoich notatek: {shared}.} many{Usunięto z Twoich notatek: {shared}.} one{Usunięto z Twoich notatek: {shared}.} other{Usunięto z Twoich notatek: {shared}.}}",
   "@notesTrashedMixed": {
     "description": "Message after deleting picked notes: {owned} of the person’s own notes went to the trash and {shared} notes others shared with them left their list. It has an Undo button.",
     "placeholders": {
@@ -2544,7 +2544,7 @@
   "@notesItemUnchecked": {
     "description": "A checklist item that isn’t ticked, on a note card. Only screen readers read the words between <hidden> and </hidden>; <item></item> is where the item’s text goes. Keep both tags."
   },
-  "notesDoneCount": "{count, plural, other{Ukończone: {count}}}",
+  "notesDoneCount": "{count, plural, few{Ukończone: {count}} many{Ukończone: {count}} one{Ukończone: {count}} other{Ukończone: {count}}}",
   "@notesDoneCount": {
     "description": "Line on a note card in place of ticked checklist items: how many are ticked. Short.",
     "placeholders": {
@@ -2554,7 +2554,7 @@
       }
     }
   },
-  "notesDoneAll": "{count, plural, other{Ukończone wszystkie: {count}}}",
+  "notesDoneAll": "{count, plural, few{Ukończone wszystkie: {count}} many{Ukończone wszystkie: {count}} one{Ukończone wszystkie: {count}} other{Ukończone wszystkie: {count}}}",
   "@notesDoneAll": {
     "description": "Line on a note card in place of its checklist when every item is ticked. Short.",
     "placeholders": {
@@ -2622,7 +2622,7 @@
   "@trashSearch": {
     "description": "Hint inside the empty search field on the trash page."
   },
-  "trashSubtitle": "{count, plural, =1{Notatki w koszu są trwale usuwane po 1 dniu.} other{Notatki w koszu są trwale usuwane po {count} dniach.}}",
+  "trashSubtitle": "{count, plural, =1{Notatki w koszu są trwale usuwane po 1 dniu.} few{Notatki w koszu są trwale usuwane po {count} dniach.} many{Notatki w koszu są trwale usuwane po {count} dniach.} other{Notatki w koszu są trwale usuwane po {count} dniach.}}",
   "@trashSubtitle": {
     "description": "Line under the Trash title.",
     "placeholders": {
@@ -2640,7 +2640,7 @@
   "@trashEmptyStateTitle": {
     "description": "Title of the trash page when it has no notes."
   },
-  "trashEmptyStateHelp": "{count, plural, =1{Usunięte notatki pozostają tu przez 1 dzień.} other{Usunięte notatki pozostają tu przez {count} dni.}}",
+  "trashEmptyStateHelp": "{count, plural, =1{Usunięte notatki pozostają tu przez 1 dzień.} few{Usunięte notatki pozostają tu przez {count} dni.} many{Usunięte notatki pozostają tu przez {count} dni.} other{Usunięte notatki pozostają tu przez {count} dni.}}",
   "@trashEmptyStateHelp": {
     "description": "Help on the empty trash page.",
     "placeholders": {
@@ -2682,7 +2682,7 @@
       }
     }
   },
-  "trashRestoreFailed": "{count, plural, =1{Nie udało się przywrócić notatki} other{Nie udało się przywrócić notatek}}",
+  "trashRestoreFailed": "{count, plural, =1{Nie udało się przywrócić notatki} few{Nie udało się przywrócić notatek} many{Nie udało się przywrócić notatek} other{Nie udało się przywrócić notatek}}",
   "@trashRestoreFailed": {
     "description": "Error message when bringing notes back from the trash failed, with a Try again button.",
     "placeholders": {
@@ -2710,7 +2710,7 @@
   "@trashEmptyFailed": {
     "description": "Error message when emptying the trash failed, with a Try again button."
   },
-  "trashDeleteFailed": "{count, plural, =1{Nie udało się usunąć notatki} other{Nie udało się usunąć notatek}}",
+  "trashDeleteFailed": "{count, plural, =1{Nie udało się usunąć notatki} few{Nie udało się usunąć notatek} many{Nie udało się usunąć notatek} other{Nie udało się usunąć notatek}}",
   "@trashDeleteFailed": {
     "description": "Error message when permanently deleting notes failed, with a Try again button.",
     "placeholders": {
@@ -2744,7 +2744,7 @@
       }
     }
   },
-  "trashDeleteConfirmMessage": "{count, plural, =1{Tej operacji nie można cofnąć. Osoby, którym ją udostępniono, także stracą dostęp.} other{Tej operacji nie można cofnąć. Osoby, którym je udostępniono, także stracą dostęp.}}",
+  "trashDeleteConfirmMessage": "{count, plural, =1{Tej operacji nie można cofnąć. Osoby, którym ją udostępniono, także stracą dostęp.} few{Tej operacji nie można cofnąć. Osoby, którym je udostępniono, także stracą dostęp.} many{Tej operacji nie można cofnąć. Osoby, którym je udostępniono, także stracą dostęp.} other{Tej operacji nie można cofnąć. Osoby, którym je udostępniono, także stracą dostęp.}}",
   "@trashDeleteConfirmMessage": {
     "description": "Message of the dialog that confirms permanently deleting notes in the trash.",
     "placeholders": {
@@ -2842,7 +2842,7 @@
   "@tagsUpdateFailed": {
     "description": "Error message when adding or removing a tag on picked notes failed, with a Try again button."
   },
-  "tagsUpdatedOn": "{count, plural, =1{Zaktualizowano tagi w 1 notatce} other{Zaktualizowano tagi w {count} notatkach}}",
+  "tagsUpdatedOn": "{count, plural, =1{Zaktualizowano tagi w 1 notatce} few{Zaktualizowano tagi w {count} notatkach} many{Zaktualizowano tagi w {count} notatkach} other{Zaktualizowano tagi w {count} notatkach}}",
   "@tagsUpdatedOn": {
     "description": "Message after the tag picker for picked notes closed with changes, with an Undo button.",
     "placeholders": {
@@ -3316,7 +3316,7 @@
       }
     }
   },
-  "shareSharedWithCount": "{count, plural, =1{Udostępniono 1 osobie} other{Udostępniono {count} osobom}}",
+  "shareSharedWithCount": "{count, plural, =1{Udostępniono 1 osobie} few{Udostępniono {count} osobom} many{Udostępniono {count} osobom} other{Udostępniono {count} osobom}}",
   "@shareSharedWithCount": {
     "description": "Tooltip of the people count on a note card: how many people the note is shared with.",
     "placeholders": {
@@ -3326,7 +3326,7 @@
       }
     }
   },
-  "shareSharedWithOpen": "{count, plural, =1{Udostępniono 1 osobie. Otwórz udostępnianie} other{Udostępniono {count} osobom. Otwórz udostępnianie}}",
+  "shareSharedWithOpen": "{count, plural, =1{Udostępniono 1 osobie. Otwórz udostępnianie} few{Udostępniono {count} osobom. Otwórz udostępnianie} many{Udostępniono {count} osobom. Otwórz udostępnianie} other{Udostępniono {count} osobom. Otwórz udostępnianie}}",
   "@shareSharedWithOpen": {
     "description": "Screen reader label of the people count on a note card, which opens the share dialog. “Share” is the name of that dialog.",
     "placeholders": {
@@ -3592,7 +3592,7 @@
   "@navDeleteTagTitle": {
     "description": "Title of the dialog that asks before a tag is deleted. {name} is the tag's name."
   },
-  "navDeleteTagMessage": "{count, plural, =1{Tag zostanie usunięty z 1 notatki. Notatki nie zostaną usunięte.} other{Tag zostanie usunięty z {count} notatek. Notatki nie zostaną usunięte.}}",
+  "navDeleteTagMessage": "{count, plural, =1{Tag zostanie usunięty z 1 notatki. Notatki nie zostaną usunięte.} few{Tag zostanie usunięty z {count} notatek. Notatki nie zostaną usunięte.} many{Tag zostanie usunięty z {count} notatek. Notatki nie zostaną usunięte.} other{Tag zostanie usunięty z {count} notatek. Notatki nie zostaną usunięte.}}",
   "@navDeleteTagMessage": {
     "description": "Text of the dialog that asks before a tag is deleted, when notes have the tag. {count} is how many."
   },
@@ -3758,7 +3758,7 @@
   "@uiSelectAll": {
     "description": "Screen reader label of the round check box in the selection bar that selects or clears every note. Verb phrase."
   },
-  "uiSelectedCount": "{count, plural, =1{Wybrano: 1} other{Wybrano: {count}}}",
+  "uiSelectedCount": "{count, plural, =1{Wybrano: 1} few{Wybrano: {count}} many{Wybrano: {count}} other{Wybrano: {count}}}",
   "@uiSelectedCount": {
     "description": "How many notes are selected, in the selection bar. {count} is how many. Short."
   },
@@ -4730,7 +4730,7 @@
   "@adminNoPeople": {
     "description": "Shown in the list of people when there are no accounts."
   },
-  "adminShownCount": "{shown} z {total, plural, =1{1 osoby} other{{total} osób}}",
+  "adminShownCount": "{shown} z {total, plural, =1{1 osoby} few{{total} osób} many{{total} osób} other{{total} osób}}",
   "@adminShownCount": {
     "description": "Under the list of people: how many rows show out of how many accounts there are. {shown} and {total} are numbers."
   },
@@ -5286,7 +5286,7 @@
   "@adminTwoFactorOpenSettings": {
     "description": "Link next to the error that the admin has to set up two-factor first; it opens the settings page."
   },
-  "adminTwoFactorTurnedOn": "{total, plural, =1{Weryfikacja dwuetapowa włączona: {covered} z 1 osoby} other{Weryfikacja dwuetapowa włączona: {covered} z {total} osób}}",
+  "adminTwoFactorTurnedOn": "{total, plural, =1{Weryfikacja dwuetapowa włączona: {covered} z 1 osoby} few{Weryfikacja dwuetapowa włączona: {covered} z {total} osób} many{Weryfikacja dwuetapowa włączona: {covered} z {total} osób} other{Weryfikacja dwuetapowa włączona: {covered} z {total} osób}}",
   "@adminTwoFactorTurnedOn": {
     "description": "Heading of the coverage card when two-factor is optional: how many of the people who sign in with a password turned it on.",
     "placeholders": {
