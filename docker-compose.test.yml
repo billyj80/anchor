@@ -1,0 +1,16 @@
+# Throwaway instance for testing translations. Uses its own image and volume.
+name: anchor-pl-test
+
+services:
+  anchor:
+    build: .
+    image: anchor:pl-test
+    ports:
+      - "3000:3000"
+    environment:
+      APP_URL: http://localhost:3000
+    volumes:
+      - test_data:/data
+
+volumes:
+  test_data:
