@@ -1,0 +1,4243 @@
+{
+  "@@locale": "pl",
+  "appName": "Anchor Notes",
+  "@appName": {
+    "description": "The app's name in Android's recent apps, the same as its launcher name."
+  },
+  "commonBack": "Wstecz",
+  "@commonBack": {
+    "description": "Screen reader label of the back arrow in the top bar and the editor toolbar."
+  },
+  "commonCancel": "Anuluj",
+  "@commonCancel": {
+    "description": "Button that closes a dialog, sheet, search or selection without making changes."
+  },
+  "commonClose": "Zamknij",
+  "@commonClose": {
+    "description": "Spoken label of the picture viewer’s close button and of the area outside a dialog, and the button that closes the share sheet when nothing in a share can be saved."
+  },
+  "commonDone": "Gotowe",
+  "@commonDone": {
+    "description": "Small button at the top of a sheet that closes it."
+  },
+  "commonMenu": "Menu",
+  "@commonMenu": {
+    "description": "Screen reader name of a pop-up menu and of the side menu with the lists and tags."
+  },
+  "commonCloseMenu": "Zamknij menu",
+  "@commonCloseMenu": {
+    "description": "Screen reader label for the area outside an open menu, which closes it."
+  },
+  "commonShowPassword": "Pokaż hasło",
+  "@commonShowPassword": {
+    "description": "Screen reader label of the eye button that shows a hidden password."
+  },
+  "commonHidePassword": "Ukryj hasło",
+  "@commonHidePassword": {
+    "description": "Screen reader label of the eye button that hides a shown password."
+  },
+  "commonSelectedNotes": "Wybrane notatki",
+  "@commonSelectedNotes": {
+    "description": "Screen reader name of the bar shown while notes are selected."
+  },
+  "commonPlay": "Odtwórz",
+  "@commonPlay": {
+    "description": "Screen reader label of a play button for an audio file without a name."
+  },
+  "commonPause": "Wstrzymaj",
+  "@commonPause": {
+    "description": "Screen reader label of a pause button for an audio file without a name."
+  },
+  "commonPlayItem": "Odtwórz {name}",
+  "@commonPlayItem": {
+    "description": "Screen reader label of a play button for an audio or video file.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "voice-memo.m4a"
+      }
+    }
+  },
+  "commonPauseItem": "Wstrzymaj {name}",
+  "@commonPauseItem": {
+    "description": "Screen reader label of a pause button for an audio or video file.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "voice-memo.m4a"
+      }
+    }
+  },
+  "commonSwitchOn": "{label}, włączone",
+  "@commonSwitchOn": {
+    "description": "Screen reader text for a settings switch that is on.",
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "Allow self-signed certificates"
+      }
+    }
+  },
+  "commonSwitchOff": "{label}, wyłączone",
+  "@commonSwitchOff": {
+    "description": "Screen reader text for a settings switch that is off.",
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "Allow self-signed certificates"
+      }
+    }
+  },
+  "formOffline": "Jesteś offline. Połącz się z internetem, aby kontynuować.",
+  "@formOffline": {
+    "description": "Notice at the top of a form that needs the server."
+  },
+  "linkInvalid": "Nieprawidłowy link",
+  "@linkInvalid": {
+    "description": "Message when a tapped link isn’t a valid web address."
+  },
+  "linkCantOpen": "Nie udało się otworzyć linku",
+  "@linkCantOpen": {
+    "description": "Message when no app on the phone can open a tapped link."
+  },
+  "densityDefault": "Domyślne",
+  "@densityDefault": {
+    "description": "Display density with regular spacing."
+  },
+  "densityCompact": "Kompaktowy",
+  "@densityCompact": {
+    "description": "Display density with tighter spacing that fits more notes."
+  },
+  "noteFontSans": "Bezszeryfowa",
+  "@noteFontSans": {
+    "description": "Note font choice: a sans-serif font."
+  },
+  "noteFontSerif": "Szeryfowa",
+  "@noteFontSerif": {
+    "description": "Note font choice: a serif font."
+  },
+  "noteFontMono": "Stała szerokość",
+  "@noteFontMono": {
+    "description": "Note font choice: a monospaced font."
+  },
+  "textSizeSmall": "Mały",
+  "@textSizeSmall": {
+    "description": "Note text size."
+  },
+  "textSizeDefault": "Domyślny",
+  "@textSizeDefault": {
+    "description": "Note text size."
+  },
+  "textSizeLarge": "Duży",
+  "@textSizeLarge": {
+    "description": "Note text size."
+  },
+  "errorOffline": "Brak połączenia z internetem.",
+  "@errorOffline": {
+    "description": "Error when a request fails because the phone has no internet."
+  },
+  "errorTimeout": "Serwer zbyt długo nie odpowiadał.",
+  "@errorTimeout": {
+    "description": "Error when the server doesn’t answer in time."
+  },
+  "errorCertificate": "Certyfikat serwera nie jest zaufany.",
+  "@errorCertificate": {
+    "description": "Error when the server’s security certificate can’t be verified."
+  },
+  "errorCancelled": "Żądanie zostało anulowane.",
+  "@errorCancelled": {
+    "description": "Error when a request to the server stopped before it finished."
+  },
+  "errorSignInAgain": "Zaloguj się ponownie, aby kontynuować.",
+  "@errorSignInAgain": {
+    "description": "Error when the person’s sign-in has expired and the server refuses the request."
+  },
+  "errorForbidden": "Nie masz uprawnień, aby to zrobić.",
+  "@errorForbidden": {
+    "description": "Error when the server refuses an action this account isn’t allowed to do."
+  },
+  "errorNotFound": "Nie znaleziono elementu.",
+  "@errorNotFound": {
+    "description": "Error when the server can’t find what the app asked for."
+  },
+  "errorIncompatible": "Ta aplikacja i serwer nie są zgodne. Zaktualizuj je, aby kontynuować.",
+  "@errorIncompatible": {
+    "description": "Error when the app and server versions can’t work together."
+  },
+  "errorCheckInput": "Sprawdź wprowadzone informacje.",
+  "@errorCheckInput": {
+    "description": "Error at the top of a form when the server rejects what was entered."
+  },
+  "errorGeneric": "Coś poszło nie tak. Spróbuj ponownie.",
+  "@errorGeneric": {
+    "description": "Error for any unexpected failure."
+  },
+  "errorServer": "Na serwerze wystąpił problem. Spróbuj później.",
+  "@errorServer": {
+    "description": "Error when the server fails while handling a request."
+  },
+  "commonSave": "Zapisz",
+  "@commonSave": {
+    "description": "Button that saves a form or the choice made in a sheet."
+  },
+  "commonSaving": "Zapisywanie…",
+  "@commonSaving": {
+    "description": "Text on the Save button while the profile is being saved."
+  },
+  "commonUndo": "Cofnij",
+  "@commonUndo": {
+    "description": "Button that reverses the last change, in toasts and in the editor toolbar."
+  },
+  "fieldName": "Imię",
+  "@fieldName": {
+    "description": "Label of the person’s name field when signing up or editing the profile."
+  },
+  "fieldNameHint": "Twoje imię",
+  "@fieldNameHint": {
+    "description": "Hint inside the empty name field when creating an account."
+  },
+  "fieldEmail": "E-mail",
+  "@fieldEmail": {
+    "description": "Label of the email address field."
+  },
+  "fieldEmailHint": "ty@example.com",
+  "@fieldEmailHint": {
+    "description": "An example email address shown in an empty email field."
+  },
+  "fieldPassword": "Hasło",
+  "@fieldPassword": {
+    "description": "Label of the password field on the sign-in and sign-up pages."
+  },
+  "fieldCurrentPassword": "Obecne hasło",
+  "@fieldCurrentPassword": {
+    "description": "Label of the field for the old password on the change password page."
+  },
+  "fieldNewPassword": "Nowe hasło",
+  "@fieldNewPassword": {
+    "description": "Label of the field for the new password on the change password page."
+  },
+  "passwordHelp": "{count, plural, =1{Co najmniej 1 znak.} few{Co najmniej {count} znaki.} many{Co najmniej {count} znaków.} other{Co najmniej {count} znaku.}}",
+  "@passwordHelp": {
+    "description": "Shown under a new password field.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "8"
+      }
+    }
+  },
+  "authEnterName": "Wpisz swoje imię.",
+  "@authEnterName": {
+    "description": "Error under the name field when it’s left empty."
+  },
+  "authEnterEmail": "Wpisz adres e-mail.",
+  "@authEnterEmail": {
+    "description": "Error under the email field when it’s left empty."
+  },
+  "authEnterValidEmail": "Wpisz prawidłowy adres e-mail.",
+  "@authEnterValidEmail": {
+    "description": "Error under the email field when the address isn’t valid."
+  },
+  "authEnterPassword": "Wpisz hasło.",
+  "@authEnterPassword": {
+    "description": "Error under the password field on the sign-in page when it’s left empty."
+  },
+  "authEnterCurrentPassword": "Wpisz obecne hasło.",
+  "@authEnterCurrentPassword": {
+    "description": "Error under the current password field when the server says it’s missing."
+  },
+  "authPasswordTooShort": "{count, plural, =1{Użyj co najmniej 1 znaku.} few{Użyj co najmniej {count} znaków.} many{Użyj co najmniej {count} znaków.} other{Użyj co najmniej {count} znaku.}}",
+  "@authPasswordTooShort": {
+    "description": "Error under a new password that is too short.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "8"
+      }
+    }
+  },
+  "authIncorrectCredentials": "Nieprawidłowy e-mail lub hasło.",
+  "@authIncorrectCredentials": {
+    "description": "Error at the top of the sign-in form when the email or password is wrong."
+  },
+  "authPasswordless": "To konto nie używa hasła. Zaloguj się przez swojego dostawcę.",
+  "@authPasswordless": {
+    "description": "The account was created through a sign-in provider such as an identity service."
+  },
+  "authPendingApproval": "Twoje konto czeka na zatwierdzenie przez administratora.",
+  "@authPendingApproval": {
+    "description": "Error at the top of the sign-in form when an admin hasn’t approved the account yet."
+  },
+  "authPasswordSignInOff": "Logowanie przez e-mail i hasło jest wyłączone. Zaloguj się przez {provider}.",
+  "@authPasswordSignInOff": {
+    "description": "Error on the sign-in page when the server only allows signing in through a sign-in provider.",
+    "placeholders": {
+      "provider": {
+        "type": "String",
+        "example": "Pocket ID"
+      }
+    }
+  },
+  "authPasswordSignUpOff": "Rejestracja przez e-mail i hasło jest wyłączona. Zarejestruj się przez {provider}.",
+  "@authPasswordSignUpOff": {
+    "description": "Error on the sign-up page when the server only allows new accounts through a sign-in provider.",
+    "placeholders": {
+      "provider": {
+        "type": "String",
+        "example": "Pocket ID"
+      }
+    }
+  },
+  "authPasswordSignInOffHere": "Logowanie przez e-mail i hasło jest wyłączone na tym serwerze.",
+  "@authPasswordSignInOffHere": {
+    "description": "Error on the sign-in page when the server allows no email and password sign-in."
+  },
+  "authPasswordSignUpOffHere": "Rejestracja przez e-mail i hasło jest wyłączona na tym serwerze.",
+  "@authPasswordSignUpOffHere": {
+    "description": "Error on the sign-up page when the server allows no email and password sign-up."
+  },
+  "authRegistrationClosed": "Ten serwer nie przyjmuje nowych kont.",
+  "@authRegistrationClosed": {
+    "description": "Error at the top of the sign-up form when the server takes no new accounts."
+  },
+  "authEmailTaken": "Konto z tym adresem e-mail już istnieje.",
+  "@authEmailTaken": {
+    "description": "Error under the email field when signing up with an email already in use."
+  },
+  "authLastAdmin": "Jesteś jedynym administratorem tego serwera. Najpierw nadaj tę rolę komuś innemu.",
+  "@authLastAdmin": {
+    "description": "Error at the top of the delete account page when the server would be left with no admin."
+  },
+  "authWrongCurrentPassword": "Obecne hasło jest nieprawidłowe.",
+  "@authWrongCurrentPassword": {
+    "description": "Error under the current password field when it’s wrong."
+  },
+  "authSamePassword": "Nowe hasło musi różnić się od obecnego.",
+  "@authSamePassword": {
+    "description": "Error under the new password field when it matches the old one."
+  },
+  "authUnreachable": "Nie udało się połączyć z Twoim serwerem. Sprawdź połączenie i spróbuj ponownie.",
+  "@authUnreachable": {
+    "description": "Error at the top of an account form when the server can’t be reached."
+  },
+  "authProviderNotSetUp": "Logowanie przez dostawcę nie jest skonfigurowane na tym serwerze.",
+  "@authProviderNotSetUp": {
+    "description": "Error on the sign-in page when the server has no sign-in provider set up."
+  },
+  "authProviderFailed": "Nie udało się zalogować przez dostawcę. Spróbuj ponownie.",
+  "@authProviderFailed": {
+    "description": "Error on the sign-in page when signing in through a sign-in provider fails."
+  },
+  "authProviderFailedWith": "Nie udało się zalogować przez dostawcę: {detail}",
+  "@authProviderFailedWith": {
+    "description": "{detail} is the provider’s own error text, often in English.",
+    "placeholders": {
+      "detail": {
+        "type": "String",
+        "example": "access_denied"
+      }
+    }
+  },
+  "authSignIn": "Zaloguj się",
+  "@authSignIn": {
+    "description": "Button that signs in, a link to the sign-in page, and that page’s spoken name."
+  },
+  "authSigningIn": "Logowanie…",
+  "@authSigningIn": {
+    "description": "Text on the Sign in button while signing in."
+  },
+  "authContinueWith": "Kontynuuj przez {provider}",
+  "@authContinueWith": {
+    "description": "Button that signs in through a sign-in provider.",
+    "placeholders": {
+      "provider": {
+        "type": "String",
+        "example": "Pocket ID"
+      }
+    }
+  },
+  "authOpeningProvider": "Otwieranie {provider}…",
+  "@authOpeningProvider": {
+    "description": "Text on the sign-in provider button while the provider’s page opens.",
+    "placeholders": {
+      "provider": {
+        "type": "String",
+        "example": "Pocket ID"
+      }
+    }
+  },
+  "authWelcomeBack": "Witaj ponownie",
+  "@authWelcomeBack": {
+    "description": "Title of the sign-in page."
+  },
+  "authSignInToAnchor": "Zaloguj się, aby przejść do aplikacji Anchor.",
+  "@authSignInToAnchor": {
+    "description": "Under the sign-in page title when no server address is shown."
+  },
+  "authSignInTo": "Zaloguj się do {server}",
+  "@authSignInTo": {
+    "description": "Under the sign-in title. {server} is the server’s address, shown as a link that opens the server page.",
+    "placeholders": {
+      "server": {
+        "type": "String",
+        "example": "notes.example.com"
+      }
+    }
+  },
+  "authOfflineSignIn": "Jesteś offline. Połącz się z internetem, aby się zalogować.",
+  "@authOfflineSignIn": {
+    "description": "Notice at the top of the sign-in form while the phone is offline."
+  },
+  "authNewToAnchor": "Nie masz konta w Anchor?",
+  "@authNewToAnchor": {
+    "description": "Followed by the link “Create an account”."
+  },
+  "authCreateAnAccount": "Utwórz konto",
+  "@authCreateAnAccount": {
+    "description": "Link after “New to Anchor?” on the sign-in page that opens the sign-up page."
+  },
+  "authOr": "lub",
+  "@authOr": {
+    "description": "Between the sign-in provider button and the email and password fields."
+  },
+  "authCreateAccount": "Utwórz konto",
+  "@authCreateAccount": {
+    "description": "Button that submits the sign-up form; also the sign-up page’s spoken name."
+  },
+  "authCreatingAccount": "Tworzenie konta…",
+  "@authCreatingAccount": {
+    "description": "Text on the Create account button while the account is being created."
+  },
+  "authCreateYourAccount": "Utwórz konto",
+  "@authCreateYourAccount": {
+    "description": "Title of the sign-up page."
+  },
+  "authApprovalNeeded": "Zanim się zalogujesz, administrator musi zatwierdzić nowe konto.",
+  "@authApprovalNeeded": {
+    "description": "Under the sign-up page title when an admin must approve new accounts."
+  },
+  "authRegisterSubtitle": "Zacznij zapisywać swoje myśli.",
+  "@authRegisterSubtitle": {
+    "description": "Under the sign-up page title, a short welcoming line."
+  },
+  "authAlreadyHaveAccount": "Masz już konto?",
+  "@authAlreadyHaveAccount": {
+    "description": "Followed by the link “Sign in”."
+  },
+  "authWelcomeName": "Witaj w Anchor, {name}",
+  "@authWelcomeName": {
+    "description": "Message after creating an account. {name} is the person’s first name.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Ada"
+      }
+    }
+  },
+  "authWaitingTitle": "Oczekiwanie na zatwierdzenie",
+  "@authWaitingTitle": {
+    "description": "Title of the page shown after signing up, until an admin approves the account."
+  },
+  "authWaitingMessage": "Zanim się zalogujesz, administrator musi zatwierdzić Twoje konto.",
+  "@authWaitingMessage": {
+    "description": "Under the title of the page that waits for an admin to approve the account."
+  },
+  "authBackToSignIn": "Wróć do logowania",
+  "@authBackToSignIn": {
+    "description": "Button on the waiting for approval page and on the set up two-factor on the web page that returns to the sign-in page."
+  },
+  "authTwoFactorTitle": "Sprawdź aplikację uwierzytelniającą",
+  "@authTwoFactorTitle": {
+    "description": "Title of the page that asks for the 6-digit code from the person’s authenticator app after the password was accepted."
+  },
+  "authTwoFactorSubtitle": "Wpisz 6-cyfrowy kod dla {email}.",
+  "@authTwoFactorSubtitle": {
+    "description": "Under the title of the authenticator code page. {email} is the account’s email address.",
+    "placeholders": {
+      "email": {
+        "type": "String",
+        "example": "ada@example.com"
+      }
+    }
+  },
+  "authTwoFactorSubtitleNoEmail": "Wpisz 6-cyfrowy kod z aplikacji uwierzytelniającej.",
+  "@authTwoFactorSubtitleNoEmail": {
+    "description": "Under the title of the authenticator code page after signing in through the sign-in provider, when there is no email address to show."
+  },
+  "authTwoFactorCodeLabel": "Kod uwierzytelniający",
+  "@authTwoFactorCodeLabel": {
+    "description": "Name of the 6-digit code input for screen readers."
+  },
+  "authVerify": "Zweryfikuj",
+  "@authVerify": {
+    "description": "Button that checks the two-factor code."
+  },
+  "authVerifying": "Weryfikowanie…",
+  "@authVerifying": {
+    "description": "Text on the Verify button while the two-factor code is checked."
+  },
+  "authUseRecoveryCode": "Użyj kodu odzyskiwania",
+  "@authUseRecoveryCode": {
+    "description": "Link on the authenticator code page that switches to entering a recovery code."
+  },
+  "authUseAuthenticatorCode": "Użyj kodu z aplikacji",
+  "@authUseAuthenticatorCode": {
+    "description": "Link on the recovery code page that switches back to entering the 6-digit authenticator code."
+  },
+  "authRecoveryTitle": "Użyj kodu odzyskiwania",
+  "@authRecoveryTitle": {
+    "description": "Title of the page where the person enters a recovery code in place of the authenticator code."
+  },
+  "authRecoverySubtitle": "Wpisz jeden z kodów zapisanych podczas włączania weryfikacji dwuetapowej. Każdy kod działa tylko raz.",
+  "@authRecoverySubtitle": {
+    "description": "Under the title of the recovery code page."
+  },
+  "fieldRecoveryCode": "Kod odzyskiwania",
+  "@fieldRecoveryCode": {
+    "description": "Label of the recovery code field."
+  },
+  "authRecoveryCodeHint": "xxxxx-xxxxx",
+  "@authRecoveryCodeHint": {
+    "description": "Hint in the empty recovery code field, showing the code's shape: five characters, a dash, five characters. Usually kept as it is."
+  },
+  "authEnterCode": "Wpisz 6-cyfrowy kod.",
+  "@authEnterCode": {
+    "description": "Error on the authenticator code page when Verify is tapped before all 6 digits are entered."
+  },
+  "authEnterRecoveryCode": "Wpisz kod odzyskiwania.",
+  "@authEnterRecoveryCode": {
+    "description": "Error on the recovery code page when Verify is tapped with an empty field."
+  },
+  "authCodeIncorrect": "Ten kod nie zadziałał. Sprawdź go i spróbuj ponownie.",
+  "@authCodeIncorrect": {
+    "description": "Error under the code fields when the server turned down a two-factor code."
+  },
+  "authRecoveryCodeIncorrect": "Ten kod odzyskiwania nie zadziałał. Sprawdź go i spróbuj ponownie.",
+  "@authRecoveryCodeIncorrect": {
+    "description": "Error under the recovery code field when the server turned the code down: it is wrong or was already used."
+  },
+  "authTwoFactorUnavailable": "Na Twoim koncie włączona jest weryfikacja dwuetapowa, ale serwer nie może teraz sprawdzić kodów. Skontaktuj się z administratorem.",
+  "@authTwoFactorUnavailable": {
+    "description": "Error at sign-in when the account has two-factor but the server is missing what it needs to check codes."
+  },
+  "twoFactorRequiredByAdmin": "Administrator wymaga weryfikacji dwuetapowej, więc musi pozostać włączona.",
+  "@twoFactorRequiredByAdmin": {
+    "description": "Error when turning two-factor off is refused because an admin requires it for this person."
+  },
+  "twoFactorSetupEnded": "Ta konfiguracja została zakończona. Zacznij od nowa.",
+  "@twoFactorSetupEnded": {
+    "description": "Error on the set-up page when the server no longer has the key being set up, for example after it was started again elsewhere. The person goes back and starts over."
+  },
+  "authCodeExpired": "Logowanie trwało zbyt długo. Zaloguj się ponownie.",
+  "@authCodeExpired": {
+    "description": "Error on the sign-in page after the two-factor step took too long, so sign-in starts over, with a password or the provider."
+  },
+  "authCodeLocked": "{minutes, plural, =1{Zbyt wiele błędnych kodów. Spróbuj ponownie za 1 minutę.} few{Zbyt wiele błędnych kodów. Spróbuj ponownie za {minutes} minuty.} many{Zbyt wiele błędnych kodów. Spróbuj ponownie za {minutes} minut.} other{Zbyt wiele błędnych kodów. Spróbuj ponownie za {minutes} minuty.}}",
+  "@authCodeLocked": {
+    "description": "Error when too many wrong two-factor codes were entered in a row and the next try has to wait. {minutes} is how long.",
+    "placeholders": {
+      "minutes": {
+        "type": "int",
+        "example": "10"
+      }
+    }
+  },
+  "authCodeOffline": "Jesteś offline. Połącz się z internetem, aby zweryfikować kod.",
+  "@authCodeOffline": {
+    "description": "Notice at the top of the two-factor pages while the phone is offline."
+  },
+  "twoFactorTitle": "Weryfikacja dwuetapowa",
+  "@twoFactorTitle": {
+    "description": "Title of the Settings page about two-factor authentication, and of its row in Settings › Account. Short: it is the title in the bar."
+  },
+  "twoFactorHelp": "Wymagaj kodu z aplikacji uwierzytelniającej przy każdym logowaniu hasłem.",
+  "@twoFactorHelp": {
+    "description": "Under the title of Settings › Two-factor authentication: what it does."
+  },
+  "twoFactorApp": "Aplikacja uwierzytelniająca",
+  "@twoFactorApp": {
+    "description": "Row title on Settings › Two-factor authentication: an app on the phone that shows a new 6-digit code every 30 seconds."
+  },
+  "twoFactorOn": "Wł.",
+  "@twoFactorOn": {
+    "description": "Value at the right of the authenticator row, and of the Two-factor authentication row in Settings: it is turned on. Short."
+  },
+  "twoFactorOff": "Wył.",
+  "@twoFactorOff": {
+    "description": "Value at the right of the authenticator row, and of the Two-factor authentication row in Settings: it is turned off. Short."
+  },
+  "twoFactorAppDetails": "Włączono: {turnedOn}. {lastUsed}.",
+  "@twoFactorAppDetails": {
+    "description": "Second line of the authenticator row once two-factor is on. {lastUsed} is a whole phrase: “Last used today”, “Last used Sep 22” or “Never used”.",
+    "placeholders": {
+      "turnedOn": {
+        "type": "String",
+        "example": "Sep 22"
+      },
+      "lastUsed": {
+        "type": "String",
+        "example": "Last used today"
+      }
+    }
+  },
+  "twoFactorNeverUsed": "Nigdy nie użyto",
+  "@twoFactorNeverUsed": {
+    "description": "In the authenticator row: no code from the app was used yet."
+  },
+  "twoFactorLastUsedToday": "Ostatnio użyto dzisiaj",
+  "@twoFactorLastUsedToday": {
+    "description": "In the authenticator row: a code from the app was last used today."
+  },
+  "twoFactorLastUsedYesterday": "Ostatnio użyto wczoraj",
+  "@twoFactorLastUsedYesterday": {
+    "description": "In the authenticator row: a code from the app was last used yesterday."
+  },
+  "twoFactorLastUsedOn": "Ostatnio użyto: {date}",
+  "@twoFactorLastUsedOn": {
+    "description": "In the authenticator row: the day a code from the app was last used.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "Sep 22"
+      }
+    }
+  },
+  "twoFactorRecoveryCodes": "Kody odzyskiwania",
+  "@twoFactorRecoveryCodes": {
+    "description": "Row title on Settings › Two-factor authentication: the one-time codes that sign in without the authenticator app."
+  },
+  "twoFactorRecoveryCodesHelp": "Użyj jednego z nich, jeśli stracisz dostęp do aplikacji uwierzytelniającej.",
+  "@twoFactorRecoveryCodesHelp": {
+    "description": "Second line of the Recovery codes row."
+  },
+  "twoFactorRecoveryCodesLeft": "Pozostało: {count} z {total}",
+  "@twoFactorRecoveryCodesLeft": {
+    "description": "Value at the right of the Recovery codes row: how many are still unused. Short.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "8"
+      },
+      "total": {
+        "type": "int",
+        "example": "10"
+      }
+    }
+  },
+  "twoFactorRequiredNotice": "Administrator wymaga weryfikacji dwuetapowej. Włącz ją, aby nadal móc się logować.",
+  "@twoFactorRequiredNotice": {
+    "description": "Notice at the top of Settings › Two-factor authentication when the admin requires it and it is off."
+  },
+  "twoFactorSetUp": "Skonfiguruj",
+  "@twoFactorSetUp": {
+    "description": "Button at the bottom of Settings › Two-factor authentication while it is off. Verb."
+  },
+  "twoFactorReplace": "Zastąp aplikację uwierzytelniającą",
+  "@twoFactorReplace": {
+    "description": "Row on Settings › Two-factor authentication that sets up a new authenticator app instead of the current one."
+  },
+  "twoFactorNewCodes": "Wygeneruj nowe kody odzyskiwania",
+  "@twoFactorNewCodes": {
+    "description": "Row on Settings › Two-factor authentication, and the button of the page it opens. The old codes stop working."
+  },
+  "twoFactorTurnOff": "Wyłącz weryfikację dwuetapową",
+  "@twoFactorTurnOff": {
+    "description": "Red row on Settings › Two-factor authentication, and the red button of the page it opens. Verb."
+  },
+  "twoFactorLoadFailed": "Nie udało się wczytać ustawień weryfikacji dwuetapowej.",
+  "@twoFactorLoadFailed": {
+    "description": "On Settings › Two-factor authentication when the server didn’t answer, next to a Try again button."
+  },
+  "twoFactorOffline": "Jesteś offline. Połącz się z internetem, aby zmienić weryfikację dwuetapową.",
+  "@twoFactorOffline": {
+    "description": "Notice on the two-factor pages while the phone has no connection."
+  },
+  "twoFactorUnavailable": "Weryfikacja dwuetapowa nie jest dostępna na tym serwerze.",
+  "@twoFactorUnavailable": {
+    "description": "On Settings › Two-factor authentication when the server has no way to offer it."
+  },
+  "twoFactorTurnOnTitle": "Włącz weryfikację 2-etapową",
+  "@twoFactorTurnOnTitle": {
+    "description": "Title of the page that starts turning on two-factor: in Settings it asks for the password, and when an admin requires it at sign-in it sets up the authenticator app. Short: it is the title in the bar."
+  },
+  "twoFactorPasswordHint": "Wpisz hasło, aby kontynuować.",
+  "@twoFactorPasswordHint": {
+    "description": "Under the title of the page that asks for the password before turning on two-factor."
+  },
+  "twoFactorReplaceTitle": "Zastąp aplikację",
+  "@twoFactorReplaceTitle": {
+    "description": "Title of the page that asks for the password and a current code before setting up a new authenticator app. Short: it is the title in the bar."
+  },
+  "twoFactorReplaceHint": "Wpisz hasło i kod z obecnej aplikacji. Stara aplikacja przestanie działać po włączeniu nowej.",
+  "@twoFactorReplaceHint": {
+    "description": "Under the title of the page that replaces the authenticator app."
+  },
+  "twoFactorTurnOffTitle": "Wyłącz weryfikację dwuetapową",
+  "@twoFactorTurnOffTitle": {
+    "description": "Title of the page that turns two-factor off. Short: it is the title in the bar."
+  },
+  "twoFactorTurnOffText": "Do logowania wystarczy samo hasło. Kody odzyskiwania przestaną działać.",
+  "@twoFactorTurnOffText": {
+    "description": "Red notice at the top of the page that turns two-factor off."
+  },
+  "twoFactorNewCodesTitle": "Nowe kody odzyskiwania",
+  "@twoFactorNewCodesTitle": {
+    "description": "Title of the page that asks for the password and a code before handing out new recovery codes. Short: it is the title in the bar."
+  },
+  "twoFactorNewCodesText": "Stare kody przestaną działać, gdy tylko otrzymasz nowe.",
+  "@twoFactorNewCodesText": {
+    "description": "Under the title of the page that hands out new recovery codes."
+  },
+  "twoFactorContinue": "Dalej",
+  "@twoFactorContinue": {
+    "description": "Button on the page that asks for the password before setting up an authenticator app. Verb."
+  },
+  "twoFactorChecking": "Sprawdzanie…",
+  "@twoFactorChecking": {
+    "description": "The Continue button while the server checks the password."
+  },
+  "twoFactorTurningOff": "Wyłączanie…",
+  "@twoFactorTurningOff": {
+    "description": "The Turn off two-factor button while it waits for the server."
+  },
+  "twoFactorGettingCodes": "Generowanie kodów…",
+  "@twoFactorGettingCodes": {
+    "description": "The Get new recovery codes button while it waits for the server."
+  },
+  "twoFactorTurnedOff": "Wyłączono weryfikację dwuetapową",
+  "@twoFactorTurnedOff": {
+    "description": "Message after two-factor was turned off."
+  },
+  "twoFactorSetupTitle": "Skonfiguruj weryfikację",
+  "@twoFactorSetupTitle": {
+    "description": "Title of the page that adds Anchor to an authenticator app and takes a code from it. Short: it is the title in the bar."
+  },
+  "twoFactorSetupText": "Aplikacja uwierzytelniająca będzie pokazywać nowy kod co 30 sekund.",
+  "@twoFactorSetupText": {
+    "description": "Under the title of the page that sets up an authenticator app from Settings."
+  },
+  "twoFactorEnrollText": "Administrator wymaga jej, aby dalej korzystać z Anchor. Zajmie to około minuty.",
+  "@twoFactorEnrollText": {
+    "description": "Under the title of the page that sets up two-factor while signing in, when the admin requires it."
+  },
+  "twoFactorSetupLoadFailed": "Nie udało się rozpocząć konfiguracji.",
+  "@twoFactorSetupLoadFailed": {
+    "description": "On the setup page when the server didn’t hand out a key, next to a Try again button."
+  },
+  "twoFactorAddToApp": "Dodaj Anchor do aplikacji uwierzytelniającej",
+  "@twoFactorAddToApp": {
+    "description": "Label above the button that opens the authenticator app with the key filled in."
+  },
+  "twoFactorOpenApp": "Otwórz aplikację uwierzytelniającą",
+  "@twoFactorOpenApp": {
+    "description": "Button that opens the authenticator app on this phone with Anchor’s key filled in. Verb."
+  },
+  "twoFactorNoApp": "Nie otworzyła się żadna aplikacja uwierzytelniająca. Wpisz klucz w swojej aplikacji.",
+  "@twoFactorNoApp": {
+    "description": "Message when no app on the phone took the link."
+  },
+  "twoFactorOrEnterKey": "Lub wpisz ten klucz w aplikacji",
+  "@twoFactorOrEnterKey": {
+    "description": "Label above the key to type into the authenticator app by hand."
+  },
+  "twoFactorCopyKey": "Kopiuj klucz",
+  "@twoFactorCopyKey": {
+    "description": "Button next to the key, for screen readers. Verb."
+  },
+  "twoFactorKeyCopied": "Skopiowano klucz",
+  "@twoFactorKeyCopied": {
+    "description": "Message after the key was copied."
+  },
+  "twoFactorEnterCode": "Następnie wpisz wyświetlony 6-cyfrowy kod",
+  "@twoFactorEnterCode": {
+    "description": "Label above the six boxes for the code from the authenticator app."
+  },
+  "twoFactorSignsOutOthers": "Włączenie spowoduje wylogowanie na wszystkich innych urządzeniach.",
+  "@twoFactorSignsOutOthers": {
+    "description": "Notice on the setup page in Settings."
+  },
+  "twoFactorTurnOn": "Włącz",
+  "@twoFactorTurnOn": {
+    "description": "Button at the bottom of the setup page. Verb."
+  },
+  "twoFactorTurningOn": "Włączanie…",
+  "@twoFactorTurningOn": {
+    "description": "The Turn on button while the server checks the code."
+  },
+  "twoFactorCodesTitle": "Zapisz kody odzyskiwania",
+  "@twoFactorCodesTitle": {
+    "description": "Title of the page that shows the recovery codes, once. Short: it is the title in the bar."
+  },
+  "twoFactorCodesIntro": "Jeśli zgubisz telefon, każdy z tych kodów pozwoli Ci zalogować się raz.",
+  "@twoFactorCodesIntro": {
+    "description": "First sentence on the recovery codes page after turning on two-factor. Followed by “We won’t show them again.”"
+  },
+  "twoFactorCodesReplaced": "Te kody zastępują stare. Każdy pozwoli Ci zalogować się raz.",
+  "@twoFactorCodesReplaced": {
+    "description": "First sentence on the recovery codes page after getting new ones or replacing the authenticator app, which replaces the codes too. Followed by “We won’t show them again.”"
+  },
+  "twoFactorCodesShownOnce": "Nie pokażemy ich ponownie.",
+  "@twoFactorCodesShownOnce": {
+    "description": "Second sentence on the recovery codes page, in bold."
+  },
+  "twoFactorCodesCopied": "Skopiowano kody",
+  "@twoFactorCodesCopied": {
+    "description": "Message after the recovery codes were copied."
+  },
+  "twoFactorCodesShare": "Udostępnij",
+  "@twoFactorCodesShare": {
+    "description": "Button that shares the recovery codes, for example to a password manager or a note. Verb."
+  },
+  "twoFactorCodesSaved": "Kody są zapisane w bezpiecznym miejscu",
+  "@twoFactorCodesSaved": {
+    "description": "Row with a check on the recovery codes page; Done stays off until it is checked."
+  },
+  "twoFactorCodesFileTitle": "Kody odzyskiwania Anchor",
+  "@twoFactorCodesFileTitle": {
+    "description": "First line of the shared recovery codes text."
+  },
+  "twoFactorCodesFileHint": "Każdy kod działa tylko raz. Przechowuj je w bezpiecznym miejscu.",
+  "@twoFactorCodesFileHint": {
+    "description": "Second line of the shared recovery codes text."
+  },
+  "authProviderEmailUnverified": "Twój dostawca logowania nie zweryfikował tego adresu e-mail, więc nie można zalogować się na konto, które go używa. Zweryfikuj adres u dostawcy lub zaloguj się e-mailem i hasłem.",
+  "@authProviderEmailUnverified": {
+    "description": "Shown after signing in with the provider when the provider says the email isn’t verified and an account with that email already exists."
+  },
+  "authProviderEmailLinkedElsewhere": "Ten e-mail jest już połączony z innym kontem u Twojego dostawcy logowania.",
+  "@authProviderEmailLinkedElsewhere": {
+    "description": "Shown after signing in with the provider when the account with this email signs in with another account at the provider."
+  },
+  "deleteAccountTitle": "Usuń konto",
+  "@deleteAccountTitle": {
+    "description": "Title of the delete account page."
+  },
+  "deleteAccountWarning": "Tej operacji nie można cofnąć.",
+  "@deleteAccountWarning": {
+    "description": "Heading of the warning on the delete account page."
+  },
+  "deleteAccountMessage": "Konto, notatki, tagi, załączniki i przypomnienia zostaną trwale usunięte z tego serwera. Udostępnione przez Ciebie notatki nie będą już dostępne dla innych.",
+  "@deleteAccountMessage": {
+    "description": "Warning on the delete account page: what gets deleted."
+  },
+  "deleteAccountExport": "Aby zachować kopię notatek, najpierw wyeksportuj je w Ustawieniach w wersji przeglądarkowej.",
+  "@deleteAccountExport": {
+    "description": "Hint on the delete account page. Export is only on the web app, not on the phone."
+  },
+  "deleteAccountPasswordHelp": "Wpisz hasło, aby potwierdzić.",
+  "@deleteAccountPasswordHelp": {
+    "description": "Under the password field on the delete account page."
+  },
+  "deleteAccountConfirm": "Usuń konto",
+  "@deleteAccountConfirm": {
+    "description": "Button that permanently deletes the account, on the page and in its dialog."
+  },
+  "deleteAccountDeleting": "Usuwanie…",
+  "@deleteAccountDeleting": {
+    "description": "Text on the Delete account button while the account is being deleted."
+  },
+  "deleteAccountDone": "Usunięto konto",
+  "@deleteAccountDone": {
+    "description": "Toast on the sign-in page after the account was deleted."
+  },
+  "deleteAccountOffline": "Jesteś offline. Połącz się z internetem, aby usunąć konto.",
+  "@deleteAccountOffline": {
+    "description": "Notice at the top of the delete account page while the phone is offline."
+  },
+  "deleteAccountDialogTitle": "Usunąć konto?",
+  "@deleteAccountDialogTitle": {
+    "description": "Title of the dialog that confirms deleting an account with no password, one from a sign-in provider."
+  },
+  "deleteAccountDialogMessage": "Konto i notatki zostaną trwale usunięte z tego serwera.",
+  "@deleteAccountDialogMessage": {
+    "description": "Text of the dialog that confirms deleting an account with no password."
+  },
+  "passwordTitle": "Hasło",
+  "@passwordTitle": {
+    "description": "Title of the change password page."
+  },
+  "passwordChange": "Zmień hasło",
+  "@passwordChange": {
+    "description": "Button that saves the new password on the change password page."
+  },
+  "passwordChanging": "Zmienianie…",
+  "@passwordChanging": {
+    "description": "Text on the Change password button while the new password is saved."
+  },
+  "passwordChanged": "Zmieniono hasło. Wylogowano inne urządzenia.",
+  "@passwordChanged": {
+    "description": "Message after the password is changed. Every other signed-in device has to sign in again."
+  },
+  "passwordOffline": "Jesteś offline. Połącz się z internetem, aby zmienić hasło.",
+  "@passwordOffline": {
+    "description": "Notice at the top of the change password page while the phone is offline."
+  },
+  "profileTitle": "Profil",
+  "@profileTitle": {
+    "description": "Title of the page where the person edits their name and photo."
+  },
+  "profileSaved": "Zapisano profil",
+  "@profileSaved": {
+    "description": "Toast after the profile changes were saved."
+  },
+  "profileOffline": "Jesteś offline. Połącz się z internetem, aby zmienić profil.",
+  "@profileOffline": {
+    "description": "Notice at the top of the profile page while the phone is offline."
+  },
+  "profilePhoto": "Zdjęcie profilowe",
+  "@profilePhoto": {
+    "description": "Title of the sheet with options for the person’s profile picture."
+  },
+  "profilePhotoVisible": "Widzą je osoby, którym udostępniasz notatki.",
+  "@profilePhotoVisible": {
+    "description": "Under the profile photo sheet title: who sees the person’s picture."
+  },
+  "profileTakePhoto": "Zrób zdjęcie",
+  "@profileTakePhoto": {
+    "description": "Option that opens the camera to take a new profile picture."
+  },
+  "profileChoosePhoto": "Wybierz zdjęcie",
+  "@profileChoosePhoto": {
+    "description": "Option that picks a profile picture from the phone’s photos."
+  },
+  "profileRemovePhoto": "Usuń zdjęcie",
+  "@profileRemovePhoto": {
+    "description": "Option that removes the current profile picture."
+  },
+  "profilePhotoUpdated": "Zaktualizowano zdjęcie",
+  "@profilePhotoUpdated": {
+    "description": "Toast after a new profile picture was saved."
+  },
+  "profilePhotoUpdateFailed": "Nie udało się zaktualizować zdjęcia",
+  "@profilePhotoUpdateFailed": {
+    "description": "Toast when a new profile picture couldn’t be saved."
+  },
+  "profilePhotoRemoved": "Usunięto zdjęcie",
+  "@profilePhotoRemoved": {
+    "description": "Toast after the profile picture was removed, with an Undo button."
+  },
+  "profilePhotoRemoveFailed": "Nie udało się usunąć zdjęcia",
+  "@profilePhotoRemoveFailed": {
+    "description": "Toast when the profile picture couldn’t be removed."
+  },
+  "profileEmailAdminOnly": "Tylko administrator może zmienić Twój e-mail.",
+  "@profileEmailAdminOnly": {
+    "description": "Help under the read-only email field on the profile page."
+  },
+  "profileChangePhoto": "Zmień zdjęcie profilowe",
+  "@profileChangePhoto": {
+    "description": "Screen reader label of the profile picture button."
+  },
+  "commonContinue": "Dalej",
+  "@commonContinue": {
+    "description": "Button that goes to the next step on the server page or in a permission dialog."
+  },
+  "commonExpandedItem": "{label}, rozwinięte",
+  "@commonExpandedItem": {
+    "description": "Screen reader text for a section heading that is open.",
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "Advanced"
+      }
+    }
+  },
+  "commonCollapsedItem": "{label}, zwinięte",
+  "@commonCollapsedItem": {
+    "description": "Screen reader text for a section heading that is closed.",
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "Advanced"
+      }
+    }
+  },
+  "serverTitle": "Serwer",
+  "@serverTitle": {
+    "description": "Name of the server page, read by screen readers."
+  },
+  "serverWelcome": "Witaj w Anchor",
+  "@serverWelcome": {
+    "description": "Title of the first page, where the person enters their server address."
+  },
+  "serverSubtitle": "Aby zacząć, wpisz adres serwera.",
+  "@serverSubtitle": {
+    "description": "Under the title of the first page, where the server address is entered."
+  },
+  "serverAddress": "Adres serwera",
+  "@serverAddress": {
+    "description": "Label of the field for the web address of the person’s Anchor server."
+  },
+  "serverAddressHint": "notes.example.com",
+  "@serverAddressHint": {
+    "description": "An example server address shown in the empty field."
+  },
+  "serverConnecting": "Łączenie…",
+  "@serverConnecting": {
+    "description": "Text on the Continue button while the app checks the server."
+  },
+  "serverAdvanced": "Zaawansowane",
+  "@serverAdvanced": {
+    "description": "Heading of a section of extra connection settings that opens and closes."
+  },
+  "serverSelfSigned": "Zezwalaj na certyfikaty samopodpisane",
+  "@serverSelfSigned": {
+    "description": "Switch that lets the app trust a server certificate it can’t verify."
+  },
+  "serverSelfSignedWarning": "Używaj tylko z serwerem, którym zarządzasz. Anchor nie może zweryfikować jego tożsamości.",
+  "@serverSelfSignedWarning": {
+    "description": "Warning under the self-signed certificates switch while it’s on."
+  },
+  "serverCustomHeaders": "Własne nagłówki",
+  "@serverCustomHeaders": {
+    "description": "Heading of the list of extra headers sent to the server, under the self-signed certificates switch."
+  },
+  "serverCustomHeadersHint": "Wysyłane z każdym żądaniem. Dla serwera proxy przed Twoim serwerem, np. Cloudflare Access.",
+  "@serverCustomHeadersHint": {
+    "description": "Under the custom headers heading: what they are for. Cloudflare Access is a product name; keep it as it is."
+  },
+  "serverAddHeader": "Dodaj nagłówek",
+  "@serverAddHeader": {
+    "description": "Button that adds another empty name and value pair to the custom headers."
+  },
+  "serverRemoveHeader": "Usuń nagłówek",
+  "@serverRemoveHeader": {
+    "description": "Screen reader label of the trash button beside a custom header that has no name yet."
+  },
+  "serverRemoveNamedHeader": "Usuń {name}",
+  "@serverRemoveNamedHeader": {
+    "description": "Screen reader label of the trash button beside a custom header, naming it. Keep the header name as it is.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "CF-Access-Client-Id"
+      }
+    }
+  },
+  "serverHeaderRemoved": "Usunięto nagłówek",
+  "@serverHeaderRemoved": {
+    "description": "Snackbar after removing a custom header, with Undo."
+  },
+  "serverHeaderNameLabel": "Nazwa nagłówka",
+  "@serverHeaderNameLabel": {
+    "description": "Screen reader name of the field for a custom header’s name."
+  },
+  "serverHeaderValueLabel": "Wartość nagłówka",
+  "@serverHeaderValueLabel": {
+    "description": "Screen reader name of the field for a custom header’s value."
+  },
+  "serverShowHeaderValue": "Pokaż wartość",
+  "@serverShowHeaderValue": {
+    "description": "Screen reader label of the eye button that shows a custom header’s hidden value."
+  },
+  "serverHideHeaderValue": "Ukryj wartość",
+  "@serverHideHeaderValue": {
+    "description": "Screen reader label of the eye button that hides a custom header’s value again."
+  },
+  "serverHeaderNameHint": "Imię",
+  "@serverHeaderNameHint": {
+    "description": "Placeholder in the field for a custom header’s name."
+  },
+  "serverHeaderValueHint": "Wartość",
+  "@serverHeaderValueHint": {
+    "description": "Placeholder in the field for a custom header’s value."
+  },
+  "serverHeaderLimit": "Maksymalna liczba nagłówków: {max}.",
+  "@serverHeaderLimit": {
+    "description": "Note next to the disabled Add header button once the most custom headers are added.",
+    "placeholders": {
+      "max": {
+        "type": "int",
+        "example": "10"
+      }
+    }
+  },
+  "serverHeaderMissingName": "Wpisz nazwę nagłówka.",
+  "@serverHeaderMissingName": {
+    "description": "Error under a custom header’s name field when it has a value but no name."
+  },
+  "serverHeaderInvalidName": "Wpisz prawidłową nazwę nagłówka.",
+  "@serverHeaderInvalidName": {
+    "description": "Error under a custom header’s name field when the name has characters a header name can’t have."
+  },
+  "serverHeaderInvalidValue": "Wpisz prawidłową wartość nagłówka.",
+  "@serverHeaderInvalidValue": {
+    "description": "Error under a custom header’s value field when the value has characters a header can’t carry."
+  },
+  "serverHeaderReserved": "Anchor sam ustawia ten nagłówek.",
+  "@serverHeaderReserved": {
+    "description": "Error under a custom header’s name field when the app already sends a header with that name, such as Authorization. Keep it short: it sits under a narrow field."
+  },
+  "serverHeaderDuplicate": "Ten nagłówek został już dodany.",
+  "@serverHeaderDuplicate": {
+    "description": "Error under a custom header’s name field when an earlier header has the same name. Keep it short: it sits under a narrow field."
+  },
+  "serverSelfHosted": "Anchor wymaga własnego serwera.",
+  "@serverSelfHosted": {
+    "description": "Note at the bottom of the server page: Anchor has no shared public server."
+  },
+  "serverEnterAddress": "Wpisz adres serwera.",
+  "@serverEnterAddress": {
+    "description": "Error under the server address field when it’s left empty."
+  },
+  "serverEnterValidAddress": "Wpisz prawidłowy adres serwera.",
+  "@serverEnterValidAddress": {
+    "description": "Error under the server address field when the address isn’t valid."
+  },
+  "serverConnectFailed": "Nie udało się połączyć z serwerem. Spróbuj ponownie.",
+  "@serverConnectFailed": {
+    "description": "Error at the top of the server page when connecting fails for an unknown reason."
+  },
+  "serverNotAnchor": "{host} nie jest serwerem Anchor. Sprawdź adres.",
+  "@serverNotAnchor": {
+    "description": "Error when the address answers but isn’t an Anchor server.",
+    "placeholders": {
+      "host": {
+        "type": "String",
+        "example": "notes.example.com"
+      }
+    }
+  },
+  "serverUntrusted": "Nie udało się zweryfikować certyfikatu {host}. Jeśli jest samopodpisany, włącz w Zaawansowanych zezwalanie na takie certyfikaty.",
+  "@serverUntrusted": {
+    "description": "“Allow self-signed certificates” and “Advanced” are names of controls on the same page.",
+    "placeholders": {
+      "host": {
+        "type": "String",
+        "example": "notes.example.com"
+      }
+    }
+  },
+  "serverUnreachableNoScheme": "Nie udało się połączyć z {host}. Sprawdź adres lub dodaj http://, jeśli serwer nie używa https.",
+  "@serverUnreachableNoScheme": {
+    "description": "Shown when the address was typed without http:// or https://. Keep http:// and https:// as they are.",
+    "placeholders": {
+      "host": {
+        "type": "String",
+        "example": "192.168.1.5:3000"
+      }
+    }
+  },
+  "serverUnreachable": "Nie udało się połączyć z {host}. Sprawdź adres i połączenie.",
+  "@serverUnreachable": {
+    "description": "Error when nothing answers at the server address.",
+    "placeholders": {
+      "host": {
+        "type": "String",
+        "example": "notes.example.com"
+      }
+    }
+  },
+  "serverConnectAnyway": "Połącz mimo to",
+  "@serverConnectAnyway": {
+    "description": "Button in a dialog warning that the app and server versions don’t match."
+  },
+  "serverLinkLabel": "Serwer {host}. Zmień serwer",
+  "@serverLinkLabel": {
+    "description": "Screen reader label of the server address link on the sign-in page.",
+    "placeholders": {
+      "host": {
+        "type": "String",
+        "example": "notes.example.com"
+      }
+    }
+  },
+  "commonMore": "Więcej",
+  "@commonMore": {
+    "description": "Screen reader label of the three dots button that opens more actions."
+  },
+  "commonCopy": "Kopiuj",
+  "@commonCopy": {
+    "description": "Button that copies a link or the selected logs. Short: fits a small bubble."
+  },
+  "commonSelect": "Wybierz",
+  "@commonSelect": {
+    "description": "Menu item on the logs page that starts selecting logs."
+  },
+  "commonSelectAll": "Zaznacz wszystko",
+  "@commonSelectAll": {
+    "description": "Button that selects every item shown while selecting."
+  },
+  "commonDeselectAll": "Odznacz wszystko",
+  "@commonDeselectAll": {
+    "description": "Button that clears the selection when every item is selected."
+  },
+  "commonStopSelecting": "Zakończ wybieranie",
+  "@commonStopSelecting": {
+    "description": "Screen reader label of the button that leaves selection mode."
+  },
+  "commonSelectedCount": "Wybrano: {count}",
+  "@commonSelectedCount": {
+    "description": "Page title while selecting items.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "settingsTitle": "Ustawienia",
+  "@settingsTitle": {
+    "description": "Title of the Settings page, also the name of the button that opens it."
+  },
+  "settingsProfileCard": "{name}, {email}. Profil",
+  "@settingsProfileCard": {
+    "description": "Screen reader label of the card that opens the profile.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Ada Lovelace"
+      },
+      "email": {
+        "type": "String",
+        "example": "ada@example.com"
+      }
+    }
+  },
+  "settingsAppearance": "Wygląd",
+  "@settingsAppearance": {
+    "description": "Section label in Settings for theme and density."
+  },
+  "settingsDensity": "Zagęszczenie",
+  "@settingsDensity": {
+    "description": "Setting for how tightly the app spaces notes and other items."
+  },
+  "settingsDensityHelp": "Widok kompaktowy mieści więcej notatek na ekranie.",
+  "@settingsDensityHelp": {
+    "description": "Under the Density setting; Compact is the name of one of its options."
+  },
+  "settingsTheme": "Motyw",
+  "@settingsTheme": {
+    "description": "Screen reader name of the group of light, dark and automatic theme choices."
+  },
+  "themeLight": "Jasny",
+  "@themeLight": {
+    "description": "Theme choice with a light background. Short: one of three tiles in a row."
+  },
+  "themeDark": "Ciemny",
+  "@themeDark": {
+    "description": "Theme choice with a dark background. Short: one of three tiles in a row."
+  },
+  "themeAutomatic": "Automatycznie",
+  "@themeAutomatic": {
+    "description": "Theme that follows the phone’s light or dark setting."
+  },
+  "settingsEditor": "Edytor",
+  "@settingsEditor": {
+    "description": "Section label in Settings for how notes look and behave while writing."
+  },
+  "settingsFont": "Czcionka",
+  "@settingsFont": {
+    "description": "Setting that picks the typeface used in notes."
+  },
+  "settingsTextSize": "Rozmiar tekstu",
+  "@settingsTextSize": {
+    "description": "Setting that picks how big the text in notes is."
+  },
+  "settingsMoveChecked": "Przenoś odhaczone elementy na dół",
+  "@settingsMoveChecked": {
+    "description": "Switch in Settings for checklists in notes."
+  },
+  "settingsMoveCheckedHelp": "Odhaczone elementy trafiają pod nieodhaczone.",
+  "@settingsMoveCheckedHelp": {
+    "description": "Under the switch that moves checked checklist items to the bottom."
+  },
+  "settingsPreviewTitle": "Weekend w Lizbonie",
+  "@settingsPreviewTitle": {
+    "description": "Title of a sample note that previews the font and text size."
+  },
+  "settingsPreviewText": "Spakuj się lekko. Wzgórza są strome, a tramwaje zapełniają się przed dziewiątą.",
+  "@settingsPreviewText": {
+    "description": "Text of a sample note that previews the font and text size."
+  },
+  "settingsAccount": "Konto",
+  "@settingsAccount": {
+    "description": "Section label in Settings for password and sign out."
+  },
+  "settingsPassword": "Hasło",
+  "@settingsPassword": {
+    "description": "Row in Settings that opens the change password page, or shows who manages it."
+  },
+  "settingsPasswordManaged": "Twoim hasłem zarządza {provider}.",
+  "@settingsPasswordManaged": {
+    "description": "Under the Password row when the account signs in through a sign-in provider.",
+    "placeholders": {
+      "provider": {
+        "type": "String",
+        "example": "Pocket ID"
+      }
+    }
+  },
+  "settingsPasswordManagedElsewhere": "Twoim hasłem zarządza dostawca logowania.",
+  "@settingsPasswordManagedElsewhere": {
+    "description": "Under the Password row when the account uses a sign-in provider with no known name."
+  },
+  "settingsSignOut": "Wyloguj się",
+  "@settingsSignOut": {
+    "description": "Row in Settings and the confirm button of its dialog: signs out of the account."
+  },
+  "settingsDeleteAccount": "Usuń konto",
+  "@settingsDeleteAccount": {
+    "description": "Row in Settings that opens the page for permanently deleting the account."
+  },
+  "settingsSigningOut": "Wylogowywanie…",
+  "@settingsSigningOut": {
+    "description": "The Sign out button of the sign-out dialog while signing out runs."
+  },
+  "settingsSignOutTitle": "Wylogować się?",
+  "@settingsSignOutTitle": {
+    "description": "Title of the dialog that confirms signing out."
+  },
+  "settingsSignOutMessage": "{count, plural, =0{Notatki zostaną na tym telefonie i zsynchronizują się po zalogowaniu.} =1{1 zmiana nie została jeszcze zsynchronizowana. Zostanie na tym telefonie i zsynchronizuje się po ponownym zalogowaniu.} few{{count} zmiany nie zostały jeszcze zsynchronizowane. Zostaną na tym telefonie i zsynchronizują się po ponownym zalogowaniu.} many{{count} zmian nie zostało jeszcze zsynchronizowanych. Zostaną na tym telefonie i zsynchronizują się po ponownym zalogowaniu.} other{{count} zmiany nie zostało jeszcze zsynchronizowane. Zostaną na tym telefonie i zsynchronizują się po ponownym zalogowaniu.}}",
+  "@settingsSignOutMessage": {
+    "description": "{count} is the number of changes not yet sent to the server.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "settingsHelp": "Pomoc",
+  "@settingsHelp": {
+    "description": "Section label in Settings for logs, Anchor’s GitHub and Discord pages, and supporting the developer."
+  },
+  "settingsLogs": "Dzienniki",
+  "@settingsLogs": {
+    "description": "Row in Settings that opens the app’s technical activity records."
+  },
+  "settingsLogsHelp": "Szczegóły działania do rozwiązywania problemów",
+  "@settingsLogsHelp": {
+    "description": "Under the Logs row in Settings."
+  },
+  "settingsGitHub": "GitHub",
+  "@settingsGitHub": {
+    "description": "Row in Settings that opens Anchor’s GitHub page in the browser. The site’s own name."
+  },
+  "settingsGitHubHelp": "Kod źródłowy, wydania i zgłoszenia",
+  "@settingsGitHubHelp": {
+    "description": "Under the GitHub row in Settings: what people find there."
+  },
+  "settingsDiscord": "Discord",
+  "@settingsDiscord": {
+    "description": "Row in Settings that opens Anchor’s Discord community in the browser. The service’s own name."
+  },
+  "settingsDiscordHelp": "Zadawaj pytania i dziel się pomysłami",
+  "@settingsDiscordHelp": {
+    "description": "Under the Discord row in Settings: what people do there."
+  },
+  "settingsSupport": "Wesprzyj Anchor",
+  "@settingsSupport": {
+    "description": "Row in Settings that opens a web page to donate to the developer."
+  },
+  "settingsSupportHelp": "Postaw kawę twórcy",
+  "@settingsSupportHelp": {
+    "description": "Under the Support Anchor row: a small donation to the developer."
+  },
+  "settingsOffline": "Offline. Zmiany są zapisywane na tym telefonie.",
+  "@settingsOffline": {
+    "description": "Small line at the bottom of Settings while the phone is offline."
+  },
+  "settingsSyncPaused": "Synchronizacja wstrzymana. {reason}",
+  "@settingsSyncPaused": {
+    "description": "{reason} is a short instruction, such as “Update your server.”",
+    "placeholders": {
+      "reason": {
+        "type": "String",
+        "example": "Update your server."
+      }
+    }
+  },
+  "settingsCantReach": "Brak połączenia z {host}",
+  "@settingsCantReach": {
+    "description": "Small line at the bottom of Settings when the server doesn’t answer.",
+    "placeholders": {
+      "host": {
+        "type": "String",
+        "example": "notes.example.com"
+      }
+    }
+  },
+  "settingsConnectedTo": "Połączono z {host}",
+  "@settingsConnectedTo": {
+    "description": "Small line at the bottom of Settings showing the server in use.",
+    "placeholders": {
+      "host": {
+        "type": "String",
+        "example": "notes.example.com"
+      }
+    }
+  },
+  "settingsConnectedToVersion": "Połączono z {host} · Serwer {version}",
+  "@settingsConnectedToVersion": {
+    "description": "Small line at the bottom of Settings showing the server and its version.",
+    "placeholders": {
+      "host": {
+        "type": "String",
+        "example": "notes.example.com"
+      },
+      "version": {
+        "type": "String",
+        "example": "0.17.2"
+      }
+    }
+  },
+  "settingsAppVersion": "Anchor {version}",
+  "@settingsAppVersion": {
+    "description": "The app’s name and version at the bottom of Settings.",
+    "placeholders": {
+      "version": {
+        "type": "String",
+        "example": "0.17.2"
+      }
+    }
+  },
+  "settingsAppNameShort": "Anchor",
+  "@settingsAppNameShort": {
+    "description": "The app’s short name, at the top of the menu and the bottom of Settings."
+  },
+  "settingsTagline": "Twoje myśli, zabezpieczone.",
+  "@settingsTagline": {
+    "description": "The app’s tagline under its version."
+  },
+  "logsTitle": "Dzienniki",
+  "@logsTitle": {
+    "description": "Title of the logs page and of its menu of actions."
+  },
+  "logsMenuHelp": "Kopiowanie i zapis obejmują też wcześniejsze sesje.",
+  "@logsMenuHelp": {
+    "description": "Under the title of the logs menu; Copy and Save are names of its options."
+  },
+  "logsCopyAll": "Kopiuj wszystko",
+  "@logsCopyAll": {
+    "description": "Menu item that copies every log, including earlier sessions."
+  },
+  "logsSaveToFile": "Zapisz do pliku",
+  "@logsSaveToFile": {
+    "description": "Menu item that saves every log to a file on the phone."
+  },
+  "logsClear": "Wyczyść dzienniki",
+  "@logsClear": {
+    "description": "Menu item and dialog button that delete all logs."
+  },
+  "logsCopiedAll": "Skopiowano dzienniki, także z wcześniejszych sesji",
+  "@logsCopiedAll": {
+    "description": "Toast after all logs were copied."
+  },
+  "logsCopiedNewest": "Skopiowano najnowsze wpisy. Zapisz do pliku, aby mieć wszystkie.",
+  "@logsCopiedNewest": {
+    "description": "Toast after Copy all copied only the newest logs, because all of them are too long for the clipboard. \"Save to a file\" is the menu item next to Copy all."
+  },
+  "logsClearTitle": "Wyczyścić dzienniki?",
+  "@logsClearTitle": {
+    "description": "Title of the dialog that confirms deleting all logs."
+  },
+  "logsClearMessage": "Wszystkie dzienniki na tym telefonie zostaną usunięte. Tej operacji nie można cofnąć.",
+  "@logsClearMessage": {
+    "description": "Message of the dialog that confirms deleting all logs."
+  },
+  "logsCleared": "Wyczyszczono dzienniki",
+  "@logsCleared": {
+    "description": "Toast after all logs were deleted."
+  },
+  "logsSaveDialog": "Zapisz dzienniki",
+  "@logsSaveDialog": {
+    "description": "Title of the system dialog for saving the logs file."
+  },
+  "logsSaved": "Zapisano {name}",
+  "@logsSaved": {
+    "description": "Toast after the logs were saved to a file.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "anchor-logs-20261011-2200.log"
+      }
+    }
+  },
+  "logsSaveFailed": "Nie udało się zapisać dzienników",
+  "@logsSaveFailed": {
+    "description": "Toast when the logs file couldn’t be saved."
+  },
+  "logsCopied": "{count, plural, =1{Skopiowano 1 wpis} few{Skopiowano {count} wpisy} many{Skopiowano {count} wpisów} other{Skopiowano {count} wpisu}}",
+  "@logsCopied": {
+    "description": "Toast after the selected logs were copied.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "logsSelectTitle": "Wybierz wpisy",
+  "@logsSelectTitle": {
+    "description": "Page title while selecting logs and none is selected yet."
+  },
+  "logsSearch": "Szukaj w dziennikach",
+  "@logsSearch": {
+    "description": "Hint inside the empty search field on the logs page."
+  },
+  "logsSelected": "Wybrane wpisy",
+  "@logsSelected": {
+    "description": "Screen reader name of the bar shown while logs are selected."
+  },
+  "logsLevel": "Poziom dziennika",
+  "@logsLevel": {
+    "description": "Screen reader name of the filter for log levels."
+  },
+  "logsAll": "Wszystkie",
+  "@logsAll": {
+    "description": "Filter that shows logs of every level. Short: one of five tabs in a row."
+  },
+  "logsErrors": "Błędy",
+  "@logsErrors": {
+    "description": "Filter that shows only error logs. Short: one of five tabs in a row."
+  },
+  "logsWarnings": "Ostrzeżenia",
+  "@logsWarnings": {
+    "description": "Filter that shows only warning logs. Short: one of five tabs in a row."
+  },
+  "logsInfo": "Informacje",
+  "@logsInfo": {
+    "description": "Filter that shows only general information logs. Short: one of five tabs in a row."
+  },
+  "logsDebug": "Debugowanie",
+  "@logsDebug": {
+    "description": "Filter that shows only detailed technical logs. Short: one of five tabs in a row."
+  },
+  "logsSessionNote": "Widoczna tylko ta sesja. Kopiowanie i zapis obejmują też wcześniejsze.",
+  "@logsSessionNote": {
+    "description": "Note under the log filters; Copy and Save are names of menu options."
+  },
+  "logsNoMatches": "Brak pasujących wpisów",
+  "@logsNoMatches": {
+    "description": "Empty-screen title on the logs page when the search or filter matches nothing."
+  },
+  "logsNoMatchesHelp": "Użyj innego słowa lub pokaż wszystkie poziomy.",
+  "@logsNoMatchesHelp": {
+    "description": "Empty-screen help on the logs page when the search or filter matches nothing."
+  },
+  "logsEmpty": "Brak wpisów",
+  "@logsEmpty": {
+    "description": "Empty-screen title on the logs page when nothing has been recorded."
+  },
+  "logsEmptyHelp": "Tutaj pojawi się aktywność z tej sesji.",
+  "@logsEmptyHelp": {
+    "description": "Empty-screen help on the logs page when nothing has been recorded."
+  },
+  "logLevelError": "Błąd",
+  "@logLevelError": {
+    "description": "Level tag on a single log line that records an error."
+  },
+  "logLevelWarning": "Ostrzeżenie",
+  "@logLevelWarning": {
+    "description": "Level tag on a single log line that records a warning."
+  },
+  "logLevelInfo": "Informacje",
+  "@logLevelInfo": {
+    "description": "Level tag on a single log line with general information."
+  },
+  "logLevelDebug": "Debugowanie",
+  "@logLevelDebug": {
+    "description": "Level tag on a single log line with detailed technical information."
+  },
+  "commonToday": "Dzisiaj",
+  "@commonToday": {
+    "description": "The current day, as a date heading, on a note card or in a reminder time."
+  },
+  "commonTomorrow": "Jutro",
+  "@commonTomorrow": {
+    "description": "The next day, in a reminder time or as a quick reminder choice."
+  },
+  "commonNotNow": "Nie teraz",
+  "@commonNotNow": {
+    "description": "Button that closes a permission dialog without asking for the permission."
+  },
+  "commonLater": "Później",
+  "@commonLater": {
+    "description": "Button that closes the sign in again dialog without signing in."
+  },
+  "commonOk": "OK",
+  "@commonOk": {
+    "description": "Button that closes a warning dialog."
+  },
+  "commonOpenSettings": "Otwórz ustawienia",
+  "@commonOpenSettings": {
+    "description": "Opens the phone’s settings for the app."
+  },
+  "reminderTitle": "Przypomnienie",
+  "@reminderTitle": {
+    "description": "Title of the reminder sheet, and of a reminder notification when the note has no title."
+  },
+  "reminderSheetSubtitle": "Otrzymasz powiadomienie na tym telefonie.",
+  "@reminderSheetSubtitle": {
+    "description": "Under the title of the sheet that sets a reminder."
+  },
+  "reminderDayTime": "{day}, {time}",
+  "@reminderDayTime": {
+    "description": "A reminder’s day and time, such as “Today, 6:05 PM” or “Fri, Aug 21, 9:00 AM”.",
+    "placeholders": {
+      "day": {
+        "type": "String",
+        "example": "Today"
+      },
+      "time": {
+        "type": "String",
+        "example": "6:05 PM"
+      }
+    }
+  },
+  "reminderWithRepeat": "{when} · {repeat}",
+  "@reminderWithRepeat": {
+    "description": "A repeating reminder, such as “Mon, Aug 24, 5:00 PM · Weekly”.",
+    "placeholders": {
+      "when": {
+        "type": "String",
+        "example": "Mon, Aug 24, 5:00 PM"
+      },
+      "repeat": {
+        "type": "String",
+        "example": "Weekly"
+      }
+    }
+  },
+  "reminderSpoken": "Przypomnienie: {when}",
+  "@reminderSpoken": {
+    "description": "Screen reader text of a reminder.",
+    "placeholders": {
+      "when": {
+        "type": "String",
+        "example": "Today, 6:05 PM"
+      }
+    }
+  },
+  "reminderSpokenLate": "Zaległe przypomnienie: {when}",
+  "@reminderSpokenLate": {
+    "description": "Screen reader text of a reminder whose time has passed.",
+    "placeholders": {
+      "when": {
+        "type": "String",
+        "example": "Aug 10, 5:00 PM"
+      }
+    }
+  },
+  "reminderLaterToday": "Później dzisiaj",
+  "@reminderLaterToday": {
+    "description": "Quick reminder choice for a time later on the same day."
+  },
+  "reminderNextWeek": "W przyszłym tygodniu",
+  "@reminderNextWeek": {
+    "description": "Quick reminder choice for a day in the coming week."
+  },
+  "reminderNone": "Brak przypomnienia",
+  "@reminderNone": {
+    "description": "Big summary line at the top of the reminder sheet before a time is picked."
+  },
+  "reminderPickTime": "Wybierz datę i godzinę",
+  "@reminderPickTime": {
+    "description": "Under the summary at the top of the reminder sheet before a time is picked."
+  },
+  "reminderTimePassed": "Ten czas już minął",
+  "@reminderTimePassed": {
+    "description": "Summary at the top of the reminder sheet when the picked time is in the past."
+  },
+  "reminderInMinutes": "{count, plural, =1{Za 1 minutę} few{Za {count} minuty} many{Za {count} minut} other{Za {count} minuty}}",
+  "@reminderInMinutes": {
+    "description": "How soon a reminder rings, under the summary in the reminder sheet.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "30"
+      }
+    }
+  },
+  "reminderInHours": "{count, plural, =1{Za 1 godzinę} few{Za {count} godziny} many{Za {count} godzin} other{Za {count} godziny}}",
+  "@reminderInHours": {
+    "description": "How soon a reminder rings, under the summary in the reminder sheet.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "reminderInDays": "{count, plural, =1{Za 1 dzień} few{Za {count} dni} many{Za {count} dni} other{Za {count} dnia}}",
+  "@reminderInDays": {
+    "description": "How soon a reminder rings, under the summary in the reminder sheet.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "4"
+      }
+    }
+  },
+  "reminderRepeatsDaily": "Powtarza się codziennie",
+  "@reminderRepeatsDaily": {
+    "description": "Under the summary in the reminder sheet for a reminder that rings every day."
+  },
+  "reminderRepeatsWeekly": "Powtarza się co tydzień: {weekday}",
+  "@reminderRepeatsWeekly": {
+    "description": "Under the summary in the reminder sheet for a reminder that rings weekly.",
+    "placeholders": {
+      "weekday": {
+        "type": "String",
+        "example": "Tuesday"
+      }
+    }
+  },
+  "reminderRepeatsMonthly": "Powtarza się co miesiąc, dnia {day}",
+  "@reminderRepeatsMonthly": {
+    "description": "Under the summary in the reminder sheet for a reminder that rings monthly.",
+    "placeholders": {
+      "day": {
+        "type": "int",
+        "example": "14"
+      }
+    }
+  },
+  "reminderRepeatsMonthlyEnd": "Powtarza się co miesiąc, dnia {day} lub ostatniego dnia",
+  "@reminderRepeatsMonthlyEnd": {
+    "placeholders": {
+      "day": {
+        "type": "int",
+        "example": "31"
+      }
+    },
+    "description": "For days 29 to 31: in shorter months it rings on the last day. Keep it short, it shows on one line."
+  },
+  "reminderRepeatsYearly": "Powtarza się co rok: {date}",
+  "@reminderRepeatsYearly": {
+    "description": "Under the summary in the reminder sheet for a reminder that rings once a year.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "Aug 2"
+      }
+    }
+  },
+  "repeatOnce": "Jednorazowo",
+  "@repeatOnce": {
+    "description": "How often a reminder rings: one time only, without repeating."
+  },
+  "repeatDaily": "Codziennie",
+  "@repeatDaily": {
+    "description": "How often a reminder rings. Short: one of four tabs in a row."
+  },
+  "repeatWeekly": "Co tydzień",
+  "@repeatWeekly": {
+    "description": "How often a reminder rings. Short: one of four tabs in a row."
+  },
+  "repeatMonthly": "Co miesiąc",
+  "@repeatMonthly": {
+    "description": "How often a reminder rings. Short: one of four tabs in a row."
+  },
+  "repeatYearly": "Co rok",
+  "@repeatYearly": {
+    "description": "How often a reminder rings. Short: one of four tabs in a row."
+  },
+  "reminderWhen": "Kiedy",
+  "@reminderWhen": {
+    "description": "Screen reader name of the list of reminder times."
+  },
+  "reminderPickDate": "Wybierz datę",
+  "@reminderPickDate": {
+    "description": "Row in the reminder sheet that opens a calendar and clock to choose any time."
+  },
+  "reminderDate": "Data",
+  "@reminderDate": {
+    "description": "Button that opens the calendar in the reminder sheet before a day is chosen."
+  },
+  "reminderTime": "Godzina",
+  "@reminderTime": {
+    "description": "Button that opens the clock in the reminder sheet before a time is chosen."
+  },
+  "reminderRepeat": "Powtarzaj",
+  "@reminderRepeat": {
+    "description": "Switch in the reminder sheet that makes the reminder ring again and again."
+  },
+  "reminderRemove": "Usuń",
+  "@reminderRemove": {
+    "description": "Button in the reminder sheet that deletes the note’s reminder."
+  },
+  "reminderSetFailed": "Nie udało się ustawić przypomnienia",
+  "@reminderSetFailed": {
+    "description": "Error shown when a reminder picked in the reminder sheet couldn’t be saved."
+  },
+  "reminderNotifyTitle": "Zezwolić na powiadomienia?",
+  "@reminderNotifyTitle": {
+    "description": "Title of the dialog shown before the phone asks for notification permission."
+  },
+  "reminderNotifyMessage": "Anchor potrzebuje zgody na powiadomienia, aby przypomnienia mogły dzwonić na tym telefonie.",
+  "@reminderNotifyMessage": {
+    "description": "Message of the dialog shown before the phone asks for notification permission."
+  },
+  "reminderExactTitle": "Zezwolić na dokładne alarmy?",
+  "@reminderExactTitle": {
+    "description": "Android’s “Alarms & reminders” permission."
+  },
+  "reminderExactMessage": "Android może opóźniać przypomnienia, aby oszczędzać baterię. Zezwól na dokładne alarmy, aby dzwoniły na czas.",
+  "@reminderExactMessage": {
+    "description": "Message of the dialog that asks for Android’s Alarms & reminders permission."
+  },
+  "reminderNotificationsOff": "Powiadomienia są wyłączone. Włącz je w ustawieniach telefonu.",
+  "@reminderNotificationsOff": {
+    "description": "Toast when a reminder is set but notifications for the app are blocked."
+  },
+  "monthPrevious": "Poprzedni miesiąc",
+  "@monthPrevious": {
+    "description": "Screen reader label of the arrow that shows the previous month in a calendar."
+  },
+  "monthNext": "Następny miesiąc",
+  "@monthNext": {
+    "description": "Screen reader label of the arrow that shows the next month in a calendar."
+  },
+  "reminderChannelName": "Przypomnienia",
+  "@reminderChannelName": {
+    "description": "Name of the app’s notification category in Android’s settings."
+  },
+  "reminderChannelDescription": "Przypomnienia ustawione w notatkach",
+  "@reminderChannelDescription": {
+    "description": "Description of the app’s notification category in Android’s settings."
+  },
+  "notesCount": "{count, plural, =1{1 notatka} few{{count} notatki} many{{count} notatek} other{{count} notatki}}",
+  "@notesCount": {
+    "description": "Number of notes, under the list title, in the tag sheet and the Empty trash menu.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "tagsTitle": "Tagi",
+  "@tagsTitle": {
+    "description": "Title of the sheet that tags a note, and the tags heading in the side menu."
+  },
+  "tagNotesTitle": "Taguj notatki",
+  "@tagNotesTitle": {
+    "description": "Title of the sheet that tags several selected notes at once."
+  },
+  "tagSaveFailed": "Nie udało się zapisać tagu",
+  "@tagSaveFailed": {
+    "description": "Error when a new or renamed tag couldn’t be saved."
+  },
+  "tagUpdateFailed": "Nie udało się zaktualizować tagów",
+  "@tagUpdateFailed": {
+    "description": "Toast when adding or removing tags on notes failed."
+  },
+  "tagNameTaken": "Tag o nazwie „{name}” już istnieje.",
+  "@tagNameTaken": {
+    "description": "Error when creating or renaming a tag to a name that’s already used.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "work"
+      }
+    }
+  },
+  "tagCreateNamed": "Utwórz „{name}”",
+  "@tagCreateNamed": {
+    "description": "Row in the tag sheet that makes a new tag from the typed text.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "work"
+      }
+    }
+  },
+  "tagAdded": "{tag}, dodany",
+  "@tagAdded": {
+    "description": "Screen reader text of a tag that is on the note.",
+    "placeholders": {
+      "tag": {
+        "type": "String",
+        "example": "work"
+      }
+    }
+  },
+  "tagNotAdded": "{tag}, niedodany",
+  "@tagNotAdded": {
+    "description": "Screen reader text of a tag that isn’t on the note.",
+    "placeholders": {
+      "tag": {
+        "type": "String",
+        "example": "work"
+      }
+    }
+  },
+  "tagAddedToSome": "{tag}, dodany do części notatek",
+  "@tagAddedToSome": {
+    "description": "Screen reader text of a tag on some of the selected notes.",
+    "placeholders": {
+      "tag": {
+        "type": "String",
+        "example": "work"
+      }
+    }
+  },
+  "tagSearchOrCreate": "Szukaj lub utwórz tag",
+  "@tagSearchOrCreate": {
+    "description": "Hint inside the empty search field of the tag sheet."
+  },
+  "tagsEmpty": "Brak tagów. Wpisz nazwę, aby utworzyć.",
+  "@tagsEmpty": {
+    "description": "Shown in the tag sheet when the person has no tags yet."
+  },
+  "tagSheetLabel": "Tag {name}",
+  "@tagSheetLabel": {
+    "description": "Screen reader name of the sheet for one tag.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "work"
+      }
+    }
+  },
+  "tagColor": "Kolor",
+  "@tagColor": {
+    "description": "Section label for the color choices of a tag."
+  },
+  "tagRename": "Zmień nazwę tagu",
+  "@tagRename": {
+    "description": "Row in a tag’s sheet that renames it, and title of the rename sheet."
+  },
+  "tagDelete": "Usuń tag",
+  "@tagDelete": {
+    "description": "Row in a tag’s sheet and the confirm button of its dialog: deletes the tag."
+  },
+  "tagDeleteTitle": "Usunąć tag „{name}”?",
+  "@tagDeleteTitle": {
+    "description": "Title of the dialog that confirms deleting a tag.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "work"
+      }
+    }
+  },
+  "tagDeleteMessage": "{count, plural, =1{Tag zostanie usunięty z 1 notatki. Notatki nie zostaną usunięte.} other{Tag zostanie usunięty z {count} notatek. Notatki nie zostaną usunięte.}}",
+  "@tagDeleteMessage": {
+    "description": "Message of the dialog that confirms deleting a tag that is on notes.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "tagDeleteUnused": "Żadna notatka nie ma tego tagu.",
+  "@tagDeleteUnused": {
+    "description": "Message of the dialog that confirms deleting a tag no note uses."
+  },
+  "tagDeleted": "Usunięto tag „{name}”",
+  "@tagDeleted": {
+    "description": "Toast after a tag was deleted.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "work"
+      }
+    }
+  },
+  "tagNew": "Nowy tag",
+  "@tagNew": {
+    "description": "Title of the new tag sheet, and spoken name of the plus button that opens it."
+  },
+  "tagNamePreview": "nazwa tagu",
+  "@tagNamePreview": {
+    "description": "Placeholder in the tag preview while the name field is empty. Lowercase, like a tag."
+  },
+  "tagNameHint": "Nazwa tagu",
+  "@tagNameHint": {
+    "description": "Hint inside the empty tag name field."
+  },
+  "tagCreate": "Utwórz tag",
+  "@tagCreate": {
+    "description": "Button that saves a new tag."
+  },
+  "tagRenameAction": "Zmień nazwę",
+  "@tagRenameAction": {
+    "description": "Verb: button that saves a tag’s new name."
+  },
+  "colorRed": "Czerwony",
+  "@colorRed": {
+    "description": "Screen reader name of a tag or note background color swatch."
+  },
+  "colorPink": "Różowy",
+  "@colorPink": {
+    "description": "Screen reader name of a tag, note background or highlight color swatch."
+  },
+  "colorPurple": "Fioletowy",
+  "@colorPurple": {
+    "description": "Screen reader name of a tag, note background or highlight color swatch."
+  },
+  "colorDeepPurple": "Ciemnofioletowy",
+  "@colorDeepPurple": {
+    "description": "Screen reader name of a tag color swatch, darker than purple."
+  },
+  "colorIndigo": "Indygo",
+  "@colorIndigo": {
+    "description": "Screen reader name of a dark blue tag or note background color swatch."
+  },
+  "colorBlue": "Niebieski",
+  "@colorBlue": {
+    "description": "Screen reader name of a tag, note background or highlight color swatch."
+  },
+  "colorLightBlue": "Jasnoniebieski",
+  "@colorLightBlue": {
+    "description": "Screen reader name of a tag color swatch, paler than blue."
+  },
+  "colorCyan": "Cyjan",
+  "@colorCyan": {
+    "description": "Screen reader name of a bright blue-green tag color swatch."
+  },
+  "colorTeal": "Morski",
+  "@colorTeal": {
+    "description": "Screen reader name of a dark blue-green tag or note background color swatch."
+  },
+  "colorGreen": "Zielony",
+  "@colorGreen": {
+    "description": "Screen reader name of a tag, note background or highlight color swatch."
+  },
+  "colorLightGreen": "Jasnozielony",
+  "@colorLightGreen": {
+    "description": "Screen reader name of a tag color swatch, paler than green."
+  },
+  "colorLime": "Limonkowy",
+  "@colorLime": {
+    "description": "Screen reader name of a yellow-green tag color swatch."
+  },
+  "colorAmber": "Bursztynowy",
+  "@colorAmber": {
+    "description": "Screen reader name of a golden orange-yellow tag color swatch."
+  },
+  "colorOrange": "Pomarańczowy",
+  "@colorOrange": {
+    "description": "Screen reader name of a tag or note background color swatch."
+  },
+  "colorDeepOrange": "Ciemnopomarańczowy",
+  "@colorDeepOrange": {
+    "description": "Screen reader name of a tag color swatch, redder than orange."
+  },
+  "colorBrown": "Brązowy",
+  "@colorBrown": {
+    "description": "Screen reader name of a tag or note background color swatch."
+  },
+  "colorBlueGrey": "Szaroniebieski",
+  "@colorBlueGrey": {
+    "description": "Screen reader name of a grayish blue tag color swatch."
+  },
+  "colorYellow": "Żółty",
+  "@colorYellow": {
+    "description": "Screen reader name of a tag, note background or highlight color swatch."
+  },
+  "syncSignedOutLead": "Wylogowano.",
+  "@syncSignedOutLead": {
+    "description": "Bold lead of a warning above the notes list after the sign-in expired."
+  },
+  "syncSignedOutText": "Zaloguj się ponownie, aby zsynchronizować notatki.",
+  "@syncSignedOutText": {
+    "description": "Follows the bold “Signed out.” in a warning at the top of the notes list."
+  },
+  "syncSignInAgainTitle": "Zaloguj się ponownie",
+  "@syncSignInAgainTitle": {
+    "description": "Title of the dialog that asks the person to sign in again after the sign-in expired."
+  },
+  "syncSignInAgainMessage": "Notatki zostaną na tym telefonie i zsynchronizują się po zalogowaniu.",
+  "@syncSignInAgainMessage": {
+    "description": "Message of the dialog that asks the person to sign in again."
+  },
+  "syncServerOutdatedLead": "Zaktualizuj serwer.",
+  "@syncServerOutdatedLead": {
+    "description": "Bold lead of a warning when the server is too old, also used after “Sync is paused.” in Settings."
+  },
+  "syncServerOutdatedText": "Jest zbyt stary, aby synchronizować się z tą aplikacją.",
+  "@syncServerOutdatedText": {
+    "description": "Follows the bold “Update your server.” in a warning; “It” is the server."
+  },
+  "syncServerOutdatedTitle": "Zaktualizuj serwer",
+  "@syncServerOutdatedTitle": {
+    "description": "Title of the dialog explaining that the server is too old for this app."
+  },
+  "syncServerOutdatedMessage": "Twój serwer Anchor jest zbyt stary, aby synchronizować się z tą aplikacją. Zaktualizuj serwer, aby kontynuować.",
+  "@syncServerOutdatedMessage": {
+    "description": "Message of the dialog explaining that the server is too old for this app."
+  },
+  "syncAppOutdatedLead": "Zaktualizuj Anchor.",
+  "@syncAppOutdatedLead": {
+    "description": "Bold lead of a warning when the app is too old, also used after “Sync is paused.” in Settings."
+  },
+  "syncAppOutdatedText": "Ta aplikacja jest zbyt stara, aby synchronizować się z serwerem.",
+  "@syncAppOutdatedText": {
+    "description": "Follows the bold “Update Anchor.” in a warning at the top of the notes list."
+  },
+  "syncAppOutdatedTitle": "Zaktualizuj Anchor",
+  "@syncAppOutdatedTitle": {
+    "description": "Title of the dialog explaining that the app is too old for the server."
+  },
+  "syncAppOutdatedMessage": "Ta aplikacja jest zbyt stara, aby synchronizować się z Twoim serwerem Anchor. Zaktualizuj ją, aby kontynuować.",
+  "@syncAppOutdatedMessage": {
+    "description": "Message of the dialog explaining that the app is too old for the server."
+  },
+  "syncPausedMessage": "{reason} Do tego czasu notatki zostaną na tym telefonie.",
+  "@syncPausedMessage": {
+    "description": "{reason} says which side needs an update.",
+    "placeholders": {
+      "reason": {
+        "type": "String",
+        "example": "This app is too old to sync with your Anchor server. Update the app to continue."
+      }
+    }
+  },
+  "reminderAdd": "Dodaj przypomnienie",
+  "@reminderAdd": {
+    "description": "Screen reader label of the bell button on a note without a reminder."
+  },
+  "commonYesterday": "Wczoraj",
+  "@commonYesterday": {
+    "description": "The day before today, as a date heading or on a note card."
+  },
+  "peopleCount": "{count, plural, =1{1 osoba} few{{count} osoby} many{{count} osób} other{{count} osoby}}",
+  "@peopleCount": {
+    "description": "How many people a note is shared with, beside Sharing in the note’s menu.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "wordsCount": "{count, plural, =1{1 słowo} few{{count} słowa} many{{count} słów} other{{count} słowa}}",
+  "@wordsCount": {
+    "description": "Number of words in the note, in the small line under its title.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "21"
+      }
+    }
+  },
+  "notesSelectTitle": "Wybierz notatki",
+  "@notesSelectTitle": {
+    "description": "Page title while selecting notes and none is selected yet."
+  },
+  "noteUntitled": "Bez tytułu",
+  "@noteUntitled": {
+    "description": "Shown for a note without a title."
+  },
+  "namesTwo": "{first} i {second}",
+  "@namesTwo": {
+    "description": "Two people’s first names joined, as in “Shared with Ada and Ben”.",
+    "placeholders": {
+      "first": {
+        "type": "String",
+        "example": "Ada"
+      },
+      "second": {
+        "type": "String",
+        "example": "Ben"
+      }
+    }
+  },
+  "namesMore": "{count, plural, other{{first}, {second} i jeszcze {count}}}",
+  "@namesMore": {
+    "description": "Two names and how many other people.",
+    "placeholders": {
+      "first": {
+        "type": "String",
+        "example": "Ada"
+      },
+      "second": {
+        "type": "String",
+        "example": "Ben"
+      },
+      "count": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "shareOnlyYou": "Tylko Ty widzisz tę notatkę.",
+  "@shareOnlyYou": {
+    "description": "Small line in the share sheet when the note isn’t shared with anyone."
+  },
+  "shareLoadFailed": "Nie udało się wczytać osób z dostępem.",
+  "@shareLoadFailed": {
+    "description": "Notice in the share sheet when the list of people the note is shared with didn’t load, next to a Try again button."
+  },
+  "shareSharedWith": "{count, plural, =1{Udostępniono 1 osobie.} other{Udostępniono {count} osobom.}}",
+  "@shareSharedWith": {
+    "description": "Small line in the share sheet giving how many people can see the note.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "shareSharedWithOffline": "{count, plural, =1{Udostępniono 1 osobie. Połącz się, aby zobaczyć, kto ma dostęp.} other{Udostępniono {count} osobom. Połącz się, aby zobaczyć, kto ma dostęp.}}",
+  "@shareSharedWithOffline": {
+    "description": "Small line in the share sheet while offline, when the list of people can’t load.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "shareSharedWithNames": "Udostępniono: {names}",
+  "@shareSharedWithNames": {
+    "description": "Under a note’s title, or in a toast after sharing; {names} holds first names.",
+    "placeholders": {
+      "names": {
+        "type": "String",
+        "example": "Ada and Ben"
+      }
+    }
+  },
+  "shareSharedWithCount": "{count, plural, =1{Udostępniono 1 osobie} other{Udostępniono {count} osobom}}",
+  "@shareSharedWithCount": {
+    "description": "A short line on a note, without a period.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "shareCanView": "Może wyświetlać",
+  "@shareCanView": {
+    "description": "Access level: the person can read the note but not change it."
+  },
+  "shareCanEdit": "Może edytować",
+  "@shareCanEdit": {
+    "description": "Access level: the person can read and change the note."
+  },
+  "dayTodayAt": "Dzisiaj o {time}",
+  "@dayTodayAt": {
+    "description": "When a version of a note was saved, in version history.",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "9:41 PM"
+      }
+    }
+  },
+  "dayYesterdayAt": "Wczoraj o {time}",
+  "@dayYesterdayAt": {
+    "description": "When a version of a note was saved, in version history.",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "9:41 PM"
+      }
+    }
+  },
+  "dayOnAt": "{date} o {time}",
+  "@dayOnAt": {
+    "description": "When a version of a note was saved, in version history.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "August 2, 2026"
+      },
+      "time": {
+        "type": "String",
+        "example": "9:41 PM"
+      }
+    }
+  },
+  "editedToday": "Edytowano dzisiaj",
+  "@editedToday": {
+    "description": "When the note last changed, in the small line under its title."
+  },
+  "editedYesterday": "Edytowano wczoraj",
+  "@editedYesterday": {
+    "description": "When the note last changed, in the small line under its title."
+  },
+  "editedOn": "Edytowano: {date}",
+  "@editedOn": {
+    "description": "When the note last changed, in the small line under its title.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "Mar 4"
+      }
+    }
+  },
+  "editedJustNow": "Edytowano przed chwilą",
+  "@editedJustNow": {
+    "description": "When the current version last changed, in version history."
+  },
+  "editedMinutesAgo": "{count, plural, =1{Edytowano 1 min temu} other{Edytowano {count} min temu}}",
+  "@editedMinutesAgo": {
+    "description": "When the current version last changed, in version history.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "editedTodayAt": "Edytowano dzisiaj o {time}",
+  "@editedTodayAt": {
+    "description": "When the current version last changed, in version history.",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "9:41 PM"
+      }
+    }
+  },
+  "editedYesterdayAt": "Edytowano wczoraj o {time}",
+  "@editedYesterdayAt": {
+    "description": "When the current version last changed, in version history.",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "9:41 PM"
+      }
+    }
+  },
+  "editedOnAt": "Edytowano {date} o {time}",
+  "@editedOnAt": {
+    "description": "When the current version last changed, in version history.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "August 2, 2026"
+      },
+      "time": {
+        "type": "String",
+        "example": "9:41 PM"
+      }
+    }
+  },
+  "trashRule": "{count, plural, =1{Notatki stąd są usuwane po 1 dniu.} other{Notatki stąd są usuwane po {count} dniach.}}",
+  "@trashRule": {
+    "description": "Under the Trash title in the trash menu, which has the Empty trash option.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "30"
+      }
+    }
+  },
+  "trashEmpty": "{count, plural, =1{Usunięte notatki pozostają tu przez 1 dzień.} other{Usunięte notatki pozostają tu przez {count} dni.}}",
+  "@trashEmpty": {
+    "description": "Empty-screen help when the trash has no notes.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "30"
+      }
+    }
+  },
+  "trashDaysLeft": "{count, plural, =1{Został 1 dzień} few{Zostały {count} dni} many{Zostało {count} dni} other{Zostało {count} dnia}}",
+  "@trashDaysLeft": {
+    "description": "Small label on a note card in the trash: days until it’s permanently deleted.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "30"
+      }
+    }
+  },
+  "trashDeletesOn": "Zostanie usunięta: {date}.",
+  "@trashDeletesOn": {
+    "description": "Follows the bold “In trash.” at the bottom of a note opened from the trash. {date} has the full month name.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "November 10"
+      }
+    }
+  },
+  "trashDeletesAfter": "{count, plural, =1{Zostanie usunięta po 1 dniu.} other{Zostanie usunięta po {count} dniach.}}",
+  "@trashDeletesAfter": {
+    "description": "Follows the bold “In trash.” when the date the note was deleted isn’t known.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "30"
+      }
+    }
+  },
+  "historyKept": "{count, plural, =1{Po każdej zmianie notatki zapisywana jest wersja i przechowywana przez 1 dzień.} other{Po każdej zmianie notatki zapisywana jest wersja i przechowywana przez {count} dni.}}",
+  "@historyKept": {
+    "description": "Empty-screen help in version history when the note has no earlier versions.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "90"
+      }
+    }
+  },
+  "historyLimit": "{count, plural, =1{Edycje starsze niż 1 dzień są usuwane.} other{Edycje starsze niż {count} dni są usuwane.}}",
+  "@historyLimit": {
+    "description": "Small note at the end of the version history list.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "90"
+      }
+    }
+  },
+  "historyEarlier": "Wcześniejsza wersja",
+  "@historyEarlier": {
+    "description": "Label of a version saved by an ordinary edit of the note."
+  },
+  "historyNotSaved": "Niezapisana",
+  "@historyNotSaved": {
+    "description": "A version that couldn’t be saved because the note had already changed elsewhere."
+  },
+  "historyBeforeRestore": "Przed przywróceniem",
+  "@historyBeforeRestore": {
+    "description": "A version saved just before an older version was restored."
+  },
+  "historySomeone": "Ktoś",
+  "@historySomeone": {
+    "description": "The author of a version when it isn’t known."
+  },
+  "historyYou": "Ty",
+  "@historyYou": {
+    "description": "The author of a version when it’s the person using the app."
+  },
+  "navNotes": "Notatki",
+  "@navNotes": {
+    "description": "Item in the side menu and title of the main list of notes."
+  },
+  "navArchive": "Archiwizuj",
+  "@navArchive": {
+    "description": "Noun: the side menu item and list title for archived notes."
+  },
+  "navTrash": "Kosz",
+  "@navTrash": {
+    "description": "Noun: the side menu item and list title for deleted notes."
+  },
+  "drawerAccount": "{name}, Ustawienia",
+  "@drawerAccount": {
+    "description": "Screen reader label of the account row at the bottom of the menu.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Ada Lovelace"
+      }
+    }
+  },
+  "shareNowCanView": "{person} może teraz wyświetlać",
+  "@shareNowCanView": {
+    "description": "Message after changing someone’s access.",
+    "placeholders": {
+      "person": {
+        "type": "String",
+        "example": "Ada"
+      }
+    }
+  },
+  "shareNowCanEdit": "{person} może teraz edytować",
+  "@shareNowCanEdit": {
+    "description": "Message after changing someone’s access.",
+    "placeholders": {
+      "person": {
+        "type": "String",
+        "example": "Ada"
+      }
+    }
+  },
+  "revisionComparedCurrent": "Porównanie z bieżącą wersją",
+  "@revisionComparedCurrent": {
+    "description": "Shown above a version’s changes when they’re compared with the latest text."
+  },
+  "revisionComparedTodayAt": "Porównanie z wersją z dzisiaj, {time}",
+  "@revisionComparedTodayAt": {
+    "description": "Shown above a version’s changes: the later version they’re compared with.",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "9:41 PM"
+      }
+    }
+  },
+  "revisionComparedYesterdayAt": "Porównanie z wersją z wczoraj, {time}",
+  "@revisionComparedYesterdayAt": {
+    "description": "Shown above a version’s changes: the later version they’re compared with.",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "9:41 PM"
+      }
+    }
+  },
+  "revisionComparedOnAt": "Porównanie z wersją z {date}, {time}",
+  "@revisionComparedOnAt": {
+    "description": "Shown above a version’s changes: the later version they’re compared with.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "August 2, 2026"
+      },
+      "time": {
+        "type": "String",
+        "example": "9:41 PM"
+      }
+    }
+  },
+  "listArchiveLine": "Ukryta w Notatkach",
+  "@listArchiveLine": {
+    "description": "The line under the Archive title: archived notes don’t show in the Notes list."
+  },
+  "listTrashLine": "{count, plural, =1{Usunięcie po 1 dniu} other{Usunięcie po {count} dniach}}",
+  "@listTrashLine": {
+    "description": "The line under the Trash title: how long notes stay in the trash.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "30"
+      }
+    }
+  },
+  "listOfflineSaved": "Offline · zmiany są zapisywane na tym telefonie",
+  "@listOfflineSaved": {
+    "description": "The line under the list title while offline with nothing waiting to sync."
+  },
+  "listOfflineChanges": "{count, plural, =1{Offline · 1 zmiana do synchronizacji} few{Offline · {count} zmiany do synchronizacji} many{Offline · {count} zmian do synchronizacji} other{Offline · {count} zmiany do synchronizacji}}",
+  "@listOfflineChanges": {
+    "description": "The line under the list title while offline, with changes that haven’t been sent yet.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "listSyncFailed": "Nie udało się zsynchronizować",
+  "@listSyncFailed": {
+    "description": "The line under the list title after the last sync failed, until one works."
+  },
+  "listTitleMenu": "{title}, otwórz menu",
+  "@listTitleMenu": {
+    "description": "Screen reader label of the list title, which opens the menu.",
+    "placeholders": {
+      "title": {
+        "type": "String",
+        "example": "Notes"
+      }
+    }
+  },
+  "searchNotes": "Szukaj notatek",
+  "@searchNotes": {
+    "description": "Hint inside the empty search field on the Notes list."
+  },
+  "searchArchive": "Szukaj w archiwum",
+  "@searchArchive": {
+    "description": "Hint inside the empty search field on the Archive list."
+  },
+  "searchTrash": "Szukaj w koszu",
+  "@searchTrash": {
+    "description": "Hint inside the empty search field on the Trash list."
+  },
+  "actionTag": "Tag",
+  "@actionTag": {
+    "description": "Action that opens the tag picker for notes."
+  },
+  "actionPin": "Przypnij",
+  "@actionPin": {
+    "description": "Verb, in the note menu and selection bar: keeps notes at the top of the list."
+  },
+  "actionUnpin": "Odepnij",
+  "@actionUnpin": {
+    "description": "Verb, in the note menu and selection bar: stops keeping notes at the top."
+  },
+  "actionShare": "Udostępnij",
+  "@actionShare": {
+    "description": "Verb: opens sharing for a note or a picture; also the title of the share sheet."
+  },
+  "actionHistory": "Historia wersji",
+  "@actionHistory": {
+    "description": "Menu item and button that open a note’s earlier versions; also that page’s title."
+  },
+  "actionMakeCopy": "Utwórz kopię",
+  "@actionMakeCopy": {
+    "description": "Row in a note’s More sheet that makes a copy of the note and opens the copy."
+  },
+  "noteCopyMade": "Utworzono kopię",
+  "@noteCopyMade": {
+    "description": "Snackbar after a copy of the note was made and opened, with an Undo button."
+  },
+  "noteCopyFailed": "Nie udało się utworzyć kopii",
+  "@noteCopyFailed": {
+    "description": "Error snackbar when making a copy of the note failed."
+  },
+  "actionUncheckAll": "Odznacz wszystko",
+  "@actionUncheckAll": {
+    "description": "Item in a note's More menu that unchecks every checked item in the note's checklists. Shown for notes with a checklist, dimmed while no item is checked."
+  },
+  "actionDeleteChecked": "Usuń odhaczone elementy",
+  "@actionDeleteChecked": {
+    "description": "Item in a note's More menu that deletes every checked item from the note's checklists, with Undo. Shown for notes with a checklist, dimmed while no item is checked."
+  },
+  "actionArchive": "Archiwizuj",
+  "@actionArchive": {
+    "description": "Verb: moves notes to the archive."
+  },
+  "actionUnarchive": "Przywróć z archiwum",
+  "@actionUnarchive": {
+    "description": "Verb, in menus and the selection bar: moves notes from the archive back to Notes."
+  },
+  "actionDelete": "Usuń",
+  "@actionDelete": {
+    "description": "Verb: moves notes to the trash or deletes a picture. Short: fits the selection bar."
+  },
+  "actionRemove": "Usuń",
+  "@actionRemove": {
+    "description": "Removes a note shared with you from your notes."
+  },
+  "actionRestore": "Przywróć",
+  "@actionRestore": {
+    "description": "Verb: brings notes back from the trash, or brings back an earlier version."
+  },
+  "actionDeletePermanently": "Usuń trwale",
+  "@actionDeletePermanently": {
+    "description": "Button that permanently deletes notes in the trash."
+  },
+  "notesPinned": "{count, plural, =1{Przypięto notatkę} few{Przypięto {count} notatki} many{Przypięto {count} notatek} other{Przypięto {count} notatki}}",
+  "@notesPinned": {
+    "description": "Toast after notes were pinned to the top of the list, with an Undo button.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "notesUnpinned": "{count, plural, =1{Odpięto notatkę} few{Odpięto {count} notatki} many{Odpięto {count} notatek} other{Odpięto {count} notatki}}",
+  "@notesUnpinned": {
+    "description": "Toast after notes were unpinned, with an Undo button.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "notesArchived": "{count, plural, =1{Zarchiwizowano notatkę} few{Zarchiwizowano {count} notatki} many{Zarchiwizowano {count} notatek} other{Zarchiwizowano {count} notatki}}",
+  "@notesArchived": {
+    "description": "Toast after notes were moved to the archive, with an Undo button.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "notesUnarchived": "{count, plural, =1{Przywrócono notatkę z archiwum} few{Przywrócono {count} notatki z archiwum} many{Przywrócono {count} notatek z archiwum} other{Przywrócono {count} notatki z archiwum}}",
+  "@notesUnarchived": {
+    "description": "Toast after notes were moved out of the archive, with an Undo button.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "itemsUnchecked": "{count, plural, =1{Odznaczono element} few{Odznaczono {count} elementy} many{Odznaczono {count} elementów} other{Odznaczono {count} elementu}}",
+  "@itemsUnchecked": {
+    "description": "Toast after Uncheck all in a note's More menu, with an Undo button. The items are checklist items in the note.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "checkedItemsDeleted": "{count, plural, =1{Usunięto odhaczony element} few{Usunięto {count} odhaczone elementy} many{Usunięto {count} odhaczonych elementów} other{Usunięto {count} odhaczonego elementu}}",
+  "@checkedItemsDeleted": {
+    "description": "Toast after Delete checked items in a note's More menu, with an Undo button. The items are checklist items in the note.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "notesRestored": "{count, plural, =1{Przywrócono notatkę} few{Przywrócono {count} notatki} many{Przywrócono {count} notatek} other{Przywrócono {count} notatki}}",
+  "@notesRestored": {
+    "description": "Toast after notes were brought back from the trash, with an Undo button.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "notesDeletedForever": "{count, plural, =1{Trwale usunięto notatkę} few{Trwale usunięto {count} notatki} many{Trwale usunięto {count} notatek} other{Trwale usunięto {count} notatki}}",
+  "@notesDeletedForever": {
+    "description": "Toast after notes were permanently deleted.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "notesMovedToTrash": "{count, plural, =1{Przeniesiono notatkę do kosza} few{Przeniesiono {count} notatki do kosza} many{Przeniesiono {count} notatek do kosza} other{Przeniesiono {count} notatki do kosza}}",
+  "@notesMovedToTrash": {
+    "description": "Toast after the person’s own notes were moved to the trash.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "notesRemovedFromYours": "{count, plural, =1{Usunięto notatkę z Twoich notatek} few{Usunięto {count} notatki z Twoich notatek} many{Usunięto {count} notatek z Twoich notatek} other{Usunięto {count} notatki z Twoich notatek}}",
+  "@notesRemovedFromYours": {
+    "description": "Notes shared with the person, taken off their list.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "notesTrashedMixed": "{moved} {removed}",
+  "@notesTrashedMixed": {
+    "description": "Two sentences: notes moved to trash, and shared notes removed.",
+    "placeholders": {
+      "moved": {
+        "type": "String",
+        "example": "2 notes moved to trash."
+      },
+      "removed": {
+        "type": "String",
+        "example": "1 removed from your notes."
+      }
+    }
+  },
+  "notesMovedToTrashPart": "{count, plural, =1{Przeniesiono 1 notatkę do kosza.} few{Przeniesiono {count} notatki do kosza.} many{Przeniesiono {count} notatek do kosza.} other{Przeniesiono {count} notatki do kosza.}}",
+  "@notesMovedToTrashPart": {
+    "description": "First sentence of a toast that also mentions removed shared notes.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "notesRemovedPart": "{count, plural, =1{Usunięto z Twoich notatek: 1.} other{Usunięto z Twoich notatek: {count}.}}",
+  "@notesRemovedPart": {
+    "description": "About notes shared with the person.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  "notesRemoveSharedTitle": "Usunąć tę notatkę ze swoich notatek?",
+  "@notesRemoveSharedTitle": {
+    "description": "For a note someone else shared with the person."
+  },
+  "notesRemoveSharedMessage": "Aby znów ją zobaczyć, właściciel musi ją udostępnić ponownie.",
+  "@notesRemoveSharedMessage": {
+    "description": "Message of the dialog that removes one note someone else shared with the person."
+  },
+  "notesDeleteTitle": "{count, plural, =1{Usunąć 1 notatkę?} few{Usunąć {count} notatki?} many{Usunąć {count} notatek?} other{Usunąć {count} notatki?}}",
+  "@notesDeleteTitle": {
+    "description": "Title of the dialog that confirms deleting notes, some of them shared with the person.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "notesDeleteSharedMessage": "{count, plural, =1{Udostępniona Ci notatka zostanie usunięta z Twoich notatek. Aby znów ją zobaczyć, właściciel musi ją udostępnić ponownie.} few{{count} udostępnione Ci notatki zostaną usunięte z Twoich notatek. Aby znów je zobaczyć, właściciele muszą je udostępnić ponownie.} many{{count} udostępnionych Ci notatek zostanie usuniętych z Twoich notatek. Aby znów je zobaczyć, właściciele muszą je udostępnić ponownie.} other{{count} udostępnionej Ci notatki zostanie usunięte z Twoich notatek. Aby znów je zobaczyć, właściciele muszą je udostępnić ponownie.}}",
+  "@notesDeleteSharedMessage": {
+    "description": "Message of the dialog that confirms deleting notes that others shared with the person.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "notesDeleteForeverOneTitle": "Trwale usunąć tę notatkę?",
+  "@notesDeleteForeverOneTitle": {
+    "description": "Title of the dialog that confirms permanently deleting the open note."
+  },
+  "notesDeleteForeverTitle": "{count, plural, =1{Trwale usunąć 1 notatkę?} few{Trwale usunąć {count} notatki?} many{Trwale usunąć {count} notatek?} other{Trwale usunąć {count} notatki?}}",
+  "@notesDeleteForeverTitle": {
+    "description": "Title of the dialog that confirms permanently deleting the selected notes.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "notesDeleteForeverMessage": "{count, plural, =1{Tej operacji nie można cofnąć. Osoby, którym ją udostępniono, także stracą dostęp.} other{Tej operacji nie można cofnąć. Osoby, którym je udostępniono, także stracą dostęp.}}",
+  "@notesDeleteForeverMessage": {
+    "description": "Message of the dialog that confirms permanently deleting notes.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "trashEmptyAction": "Opróżnij kosz",
+  "@trashEmptyAction": {
+    "description": "Menu item and dialog button that permanently delete every note in the trash."
+  },
+  "trashNothing": "Nie ma czego usuwać",
+  "@trashNothing": {
+    "description": "Under the Empty trash menu item when the trash has no notes."
+  },
+  "trashEmptyTitle": "Opróżnić kosz?",
+  "@trashEmptyTitle": {
+    "description": "Title of the dialog that confirms emptying the trash."
+  },
+  "trashEmptyMessage": "{count, plural, =1{1 notatka zostanie trwale usunięta. Tej operacji nie można cofnąć.} few{{count} notatki zostaną trwale usunięte. Tej operacji nie można cofnąć.} many{{count} notatek zostanie trwale usuniętych. Tej operacji nie można cofnąć.} other{{count} notatki zostanie trwale usunięte. Tej operacji nie można cofnąć.}}",
+  "@trashEmptyMessage": {
+    "description": "Message of the dialog that confirms emptying the trash.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "trashEmptied": "Opróżniono kosz",
+  "@trashEmptied": {
+    "description": "Toast after every note in the trash was permanently deleted."
+  },
+  "listViewOptions": "Opcje widoku",
+  "@listViewOptions": {
+    "description": "Title of the sheet for layout and sort order, and the button that opens it."
+  },
+  "searchTag": "Szukaj w #{tag}",
+  "@searchTag": {
+    "description": "Hint inside the empty search field while the list shows only one tag.",
+    "placeholders": {
+      "tag": {
+        "type": "String",
+        "example": "work"
+      }
+    }
+  },
+  "searchNoResults": "Brak wyników dla „{query}”",
+  "@searchNoResults": {
+    "description": "Empty-screen title when a search finds no notes.",
+    "placeholders": {
+      "query": {
+        "type": "String",
+        "example": "lisbon"
+      }
+    }
+  },
+  "searchNoResultsHelp": "Sprawdź pisownię lub użyj innych słów.",
+  "@searchNoResultsHelp": {
+    "description": "Empty-screen help when a search finds no notes."
+  },
+  "archiveEmptyTitle": "Brak zarchiwizowanych notatek",
+  "@archiveEmptyTitle": {
+    "description": "Empty-screen title when the archive has no notes."
+  },
+  "archiveEmptyHelp": "Archiwizuj notatki, które chcesz zachować, ale nie musisz widzieć na co dzień.",
+  "@archiveEmptyHelp": {
+    "description": "Empty-screen help in the archive, where “Archive” is a verb."
+  },
+  "trashEmptyStateTitle": "Kosz jest pusty",
+  "@trashEmptyStateTitle": {
+    "description": "Empty-screen title when the trash has no notes."
+  },
+  "tagEmptyTitle": "Brak notatek z tagiem #{tag}",
+  "@tagEmptyTitle": {
+    "description": "Empty-screen title when no note has the tag the list is showing.",
+    "placeholders": {
+      "tag": {
+        "type": "String",
+        "example": "work"
+      }
+    }
+  },
+  "tagEmptyHelp": "Nowe notatki utworzone tutaj otrzymają ten tag.",
+  "@tagEmptyHelp": {
+    "description": "Empty-screen help when the list shows a tag that no note has yet."
+  },
+  "notesLoading": "Wczytywanie notatek",
+  "@notesLoading": {
+    "description": "Read by screen readers while gray card shapes stand in for notes still coming from the server."
+  },
+  "notesEmptyTitle": "Nie masz jeszcze notatek",
+  "@notesEmptyTitle": {
+    "description": "Empty-screen title when the person has no notes."
+  },
+  "notesEmptyHelp": "Stuknij „Nowa notatka”, aby napisać pierwszą.",
+  "@notesEmptyHelp": {
+    "description": "“New note” is the name of the button."
+  },
+  "notesLoadFailedTitle": "Nie udało się wczytać notatek",
+  "@notesLoadFailedTitle": {
+    "description": "Title in the middle of the notes list when the person's notes haven't come to this phone yet because it is offline, the server can't be reached or syncing is paused."
+  },
+  "notesLoadFailedHelp": "Sprawdź połączenie i spróbuj ponownie.",
+  "@notesLoadFailedHelp": {
+    "description": "Under “Couldn’t load your notes”, above a Try again button."
+  },
+  "notesLoadPausedHelp": "Notatki pojawią się tutaj po synchronizacji.",
+  "@notesLoadPausedHelp": {
+    "description": "Under “Couldn’t load your notes” while syncing is paused (signed out, or the app or the server needs an update). A warning above the list says what to do."
+  },
+  "noteNew": "Nowa notatka",
+  "@noteNew": {
+    "description": "Button that starts a new note, on the empty list and the plus button."
+  },
+  "cardNotSynced": "Jeszcze nie zsynchronizowano",
+  "@cardNotSynced": {
+    "description": "Tooltip of the cloud icon on a note card with changes not yet sent. Screen readers also read it with the card."
+  },
+  "cardPictures": "{count, plural, =1{1 obraz} few{{count} obrazy} many{{count} obrazów} other{{count} obrazu}}",
+  "@cardPictures": {
+    "description": "Read out by screen readers with a note card: how many pictures the note has.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "shareSharedBy": "Udostępnia: {name}",
+  "@shareSharedBy": {
+    "description": "Under a note’s title, or spoken on a card: who shared the note with the person.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Ada"
+      }
+    }
+  },
+  "actionSharing": "Udostępnianie",
+  "@actionSharing": {
+    "description": "The Share action when the note is already shared."
+  },
+  "actionMoveToTrash": "Przenieś do kosza",
+  "@actionMoveToTrash": {
+    "description": "Menu item that moves the open note to the trash."
+  },
+  "actionRemoveFromMine": "Usuń z moich notatek",
+  "@actionRemoveFromMine": {
+    "description": "For a note someone else shared with the person."
+  },
+  "readOnlyInTrash": "W koszu.",
+  "@readOnlyInTrash": {
+    "description": "Bold lead before a sentence about when the note will be deleted."
+  },
+  "readOnlyViewOnly": "Tylko podgląd.",
+  "@readOnlyViewOnly": {
+    "description": "Bold lead before a sentence about who can edit the note."
+  },
+  "readOnlyOwnerEdits": "Edytować może tylko właściciel.",
+  "@readOnlyOwnerEdits": {
+    "description": "Follows the bold “View only.” at the bottom of a note the person can’t edit."
+  },
+  "readOnlySharedBy": "Udostępnia: {name}.",
+  "@readOnlySharedBy": {
+    "description": "Follows the bold “View only.” at the bottom of a note someone shared with the person.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Ada"
+      }
+    }
+  },
+  "noteArchived": "Zarchiwizowane",
+  "@noteArchived": {
+    "description": "Shown on a note that is in the archive."
+  },
+  "tagAdd": "Dodaj tag",
+  "@tagAdd": {
+    "description": "Small button under the note’s title that opens the tag picker."
+  },
+  "tagRemoveNamed": "Usuń {tag}",
+  "@tagRemoveNamed": {
+    "description": "Screen reader label of the remove button on a tag chip.",
+    "placeholders": {
+      "tag": {
+        "type": "String",
+        "example": "work"
+      }
+    }
+  },
+  "starterList": "Lista",
+  "@starterList": {
+    "description": "Starts a bulleted list in an empty note."
+  },
+  "starterAttachment": "Obraz lub dźwięk",
+  "@starterAttachment": {
+    "description": "Adds a picture or an audio file to an empty note."
+  },
+  "attachmentPictureDeleted": "Usunięto obraz",
+  "@attachmentPictureDeleted": {
+    "description": "Toast after a picture was removed from a note, with an Undo button."
+  },
+  "attachmentVoiceDeleted": "Usunięto notatkę głosową",
+  "@attachmentVoiceDeleted": {
+    "description": "Toast after a voice note recorded in the app was removed from a note, with an Undo button."
+  },
+  "attachmentAddLabel": "Dodaj obraz lub dźwięk",
+  "@attachmentAddLabel": {
+    "description": "Screen reader label of the button that adds a picture or audio file to a note."
+  },
+  "attachmentAdd": "Dodaj",
+  "@attachmentAdd": {
+    "description": "Short label on a small square tile that adds a picture or audio."
+  },
+  "pullOffline": "Jesteś offline. Zmiany są zapisane na tym telefonie.",
+  "@pullOffline": {
+    "description": "Shown when the person pulls down the list to sync while offline."
+  },
+  "pullSyncing": "Synchronizowanie…",
+  "@pullSyncing": {
+    "description": "Shown above the list while a pull-down sync runs."
+  },
+  "pullUpToDate": "Wszystko aktualne",
+  "@pullUpToDate": {
+    "description": "Shown above the list after a pull-down sync finished."
+  },
+  "pullFailed": "Nie udało się zsynchronizować. Zmiany są zapisane na tym telefonie.",
+  "@pullFailed": {
+    "description": "Shown above the list when a pull-down sync failed."
+  },
+  "searchClear": "Wyczyść wyszukiwanie",
+  "@searchClear": {
+    "description": "Screen reader label of the button that empties the search field."
+  },
+  "lineText": "Tekst",
+  "@lineText": {
+    "description": "Line style: plain text."
+  },
+  "lineH1": "Nagłówek 1",
+  "@lineH1": {
+    "description": "Line style for the biggest heading, in the slash menu and the line styles toolbar."
+  },
+  "lineH2": "Nagłówek 2",
+  "@lineH2": {
+    "description": "Line style for a medium heading, in the slash menu and the line styles toolbar."
+  },
+  "lineH3": "Nagłówek 3",
+  "@lineH3": {
+    "description": "Line style for the smallest heading, in the slash menu and the line styles toolbar."
+  },
+  "lineChecklist": "Lista zadań",
+  "@lineChecklist": {
+    "description": "Line style with checkboxes; also a starter button in an empty note."
+  },
+  "lineBullet": "Lista punktowana",
+  "@lineBullet": {
+    "description": "Line style for a list with dots, in the slash menu and the toolbars."
+  },
+  "lineNumbered": "Lista numerowana",
+  "@lineNumbered": {
+    "description": "Line style for a list with numbers, in the slash menu and the line styles toolbar."
+  },
+  "lineQuote": "Cytat",
+  "@lineQuote": {
+    "description": "Noun: line style for quoted text, in the slash menu and toolbar."
+  },
+  "lineCode": "Blok kodu",
+  "@lineCode": {
+    "description": "Line style for computer code in a fixed-width font."
+  },
+  "editorLink": "Link",
+  "@editorLink": {
+    "description": "Noun: slash menu item and spoken toolbar button that add a web link."
+  },
+  "slashWordsChecklist": "zadanie zadania lista pole wyboru",
+  "@slashWordsChecklist": {
+    "description": "Search words for the slash menu, separated by spaces. Keep the English words and add your own."
+  },
+  "slashWordsH1": "h1 tytuł",
+  "@slashWordsH1": {
+    "description": "Search words for the slash menu, separated by spaces. Keep the English words and add your own."
+  },
+  "slashWordsH2": "h2 podtytuł śródtytuł",
+  "@slashWordsH2": {
+    "description": "Search words for the slash menu, separated by spaces. Keep the English words and add your own."
+  },
+  "slashWordsH3": "h3 śródtytuł",
+  "@slashWordsH3": {
+    "description": "Search words for the slash menu, separated by spaces. Keep the English words and add your own."
+  },
+  "slashWordsBullet": "punktowana wypunktowanie ul myślniki",
+  "@slashWordsBullet": {
+    "description": "Search words for the slash menu, separated by spaces. Keep the English words and add your own."
+  },
+  "slashWordsNumbered": "numerowana ol",
+  "@slashWordsNumbered": {
+    "description": "Search words for the slash menu, separated by spaces. Keep the English words and add your own."
+  },
+  "slashWordsQuote": "cytat cytowanie",
+  "@slashWordsQuote": {
+    "description": "Search words for the slash menu, separated by spaces. Keep the English words and add your own."
+  },
+  "slashWordsCode": "pre fragment kod",
+  "@slashWordsCode": {
+    "description": "Search words for the slash menu, separated by spaces. Keep the English words and add your own."
+  },
+  "slashWordsText": "akapit zwykły normalny treść",
+  "@slashWordsText": {
+    "description": "Search words for the slash menu, separated by spaces. Keep the English words and add your own."
+  },
+  "slashWordsLink": "url adres internetowy",
+  "@slashWordsLink": {
+    "description": "Search words for the slash menu, separated by spaces. Keep the English words and add your own."
+  },
+  "slashWordsAttachment": "obraz zdjęcie fotka plik głos nagranie załącznik",
+  "@slashWordsAttachment": {
+    "description": "Search words for the slash menu, separated by spaces. Keep the English words and add your own."
+  },
+  "barFormatting": "Formatowanie",
+  "@barFormatting": {
+    "description": "Screen reader name of the editor toolbar while typing."
+  },
+  "barList": "Lista",
+  "@barList": {
+    "description": "Screen reader name of the editor toolbar on a list line."
+  },
+  "barSelected": "Zaznaczony tekst",
+  "@barSelected": {
+    "description": "Screen reader name of the editor toolbar while text is selected."
+  },
+  "barStyles": "Style tekstu",
+  "@barStyles": {
+    "description": "Screen reader name of the toolbar with text and line styles, and of its button."
+  },
+  "barColors": "Kolory zakreślacza",
+  "@barColors": {
+    "description": "Screen reader name of the editor toolbar with highlight colors."
+  },
+  "barLineStyles": "Style wierszy",
+  "@barLineStyles": {
+    "description": "Screen reader name of the row of line style buttons in the editor toolbar."
+  },
+  "toolOutdent": "Zmniejsz wcięcie",
+  "@toolOutdent": {
+    "description": "Screen reader label of the toolbar button that moves a list item one level left."
+  },
+  "toolIndent": "Zwiększ wcięcie",
+  "@toolIndent": {
+    "description": "Screen reader label of the toolbar button that moves a list item one level right."
+  },
+  "toolBold": "Pogrubienie",
+  "@toolBold": {
+    "description": "Screen reader label of the toolbar button that makes text bold."
+  },
+  "toolItalic": "Kursywa",
+  "@toolItalic": {
+    "description": "Screen reader label of the toolbar button that makes text italic."
+  },
+  "toolUnderline": "Podkreślenie",
+  "@toolUnderline": {
+    "description": "Screen reader label of the toolbar button that underlines text."
+  },
+  "toolStrikethrough": "Przekreślenie",
+  "@toolStrikethrough": {
+    "description": "Screen reader label of the toolbar button that crosses text out."
+  },
+  "toolInlineCode": "Kod w tekście",
+  "@toolInlineCode": {
+    "description": "Screen reader label of the toolbar button that shows the selected words as computer code, in a fixed-width font, inside the line."
+  },
+  "toolClearFormatting": "Wyczyść formatowanie",
+  "@toolClearFormatting": {
+    "description": "Screen reader label of the toolbar button that removes bold, italic, underline, strikethrough, highlight and inline code from the text. Links and line styles stay."
+  },
+  "toolHighlight": "Zakreśl",
+  "@toolHighlight": {
+    "description": "Screen reader label of the toolbar button that marks text with a color."
+  },
+  "toolRemoveHighlight": "Usuń zakreślenie",
+  "@toolRemoveHighlight": {
+    "description": "Screen reader label of the toolbar button that removes the color mark from text."
+  },
+  "toolRedo": "Ponów",
+  "@toolRedo": {
+    "description": "Screen reader label of the toolbar button that repeats an undone change."
+  },
+  "toolHideKeyboard": "Ukryj klawiaturę",
+  "@toolHideKeyboard": {
+    "description": "Screen reader label of the toolbar button that closes the on-screen keyboard."
+  },
+  "editorEmptyItem": "Pusty element",
+  "@editorEmptyItem": {
+    "description": "Screen reader name of an empty checklist or list item."
+  },
+  "editorLinkCopied": "Skopiowano link",
+  "@editorLinkCopied": {
+    "description": "Toast after a link’s web address was copied."
+  },
+  "editorCheckedItems": "{count, plural, =1{1 odhaczony element} few{{count} odhaczone elementy} many{{count} odhaczonych elementów} other{{count} odhaczonego elementu}}",
+  "@editorCheckedItems": {
+    "description": "Folded checked items at the end of a checklist.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "linkAdd": "Dodaj link",
+  "@linkAdd": {
+    "description": "Title of the sheet that adds a link to text, and its confirm button."
+  },
+  "linkEdit": "Edytuj link",
+  "@linkEdit": {
+    "description": "Title of the sheet that changes an existing link."
+  },
+  "linkTextHint": "Tekst",
+  "@linkTextHint": {
+    "description": "Hint in the field for the words a link shows."
+  },
+  "commonOpen": "Otwórz",
+  "@commonOpen": {
+    "description": "Opens a link in the browser. Short: one of four buttons in a small bubble."
+  },
+  "commonEdit": "Edytuj",
+  "@commonEdit": {
+    "description": "Changes a link. Short: one of four buttons in a small bubble over the link."
+  },
+  "commonRemove": "Usuń",
+  "@commonRemove": {
+    "description": "Verb: removes a link from text, or a person from a shared note."
+  },
+  "editorSlashHint": "Wpisz /, aby zobaczyć więcej",
+  "@editorSlashHint": {
+    "description": "Hint in an empty line: typing a slash opens a menu of line styles."
+  },
+  "editorPlaceholder": "Zacznij pisać",
+  "@editorPlaceholder": {
+    "description": "Placeholder in an empty note."
+  },
+  "commonTryAgain": "Spróbuj ponownie",
+  "@commonTryAgain": {
+    "description": "Button that retries something that failed, such as a picture upload."
+  },
+  "historyCurrent": "Bieżąca wersja",
+  "@historyCurrent": {
+    "description": "The note’s latest text, at the top of version history and as a page title."
+  },
+  "historySavedOnPhone": "Zapisano na tym telefonie",
+  "@historySavedOnPhone": {
+    "description": "A note that hasn’t synced yet, so it has no edit time from the server."
+  },
+  "historyNoChanges": "Brak zmian",
+  "@historyNoChanges": {
+    "description": "A version that changed no lines, under its time in version history and in its title bar."
+  },
+  "historyEmptyTitle": "Brak wcześniejszych wersji",
+  "@historyEmptyTitle": {
+    "description": "Empty-screen title in version history when the note has no earlier versions."
+  },
+  "historyFetchFailed": "Nie udało się sprawdzić wersji z innych urządzeń.",
+  "@historyFetchFailed": {
+    "description": "Warning in version history when loading versions from the server failed."
+  },
+  "historyOffline": "Połącz się z internetem, aby zobaczyć wersje z innych urządzeń.",
+  "@historyOffline": {
+    "description": "Notice in version history while the phone is offline."
+  },
+  "diffAdded": "Dodane: {count}",
+  "@diffAdded": {
+    "description": "Lines added in a version.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "diffRemoved": "Usunięte: {count}",
+  "@diffRemoved": {
+    "description": "Lines removed in a version.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  "diffChanged": "Zmienione: {count}",
+  "@diffChanged": {
+    "description": "Lines changed in a version.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "diffLinesAdded": "{count, plural, =1{Dodano 1 wiersz} few{Dodano {count} wiersze} many{Dodano {count} wierszy} other{Dodano {count} wiersza}}",
+  "@diffLinesAdded": {
+    "description": "What a version did, under its time in version history and in its title bar. When it did more, the other kinds follow in the short form, as in “2 lines added, 1 removed”.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "diffLinesRemoved": "{count, plural, =1{Usunięto 1 wiersz} few{Usunięto {count} wiersze} many{Usunięto {count} wierszy} other{Usunięto {count} wiersza}}",
+  "@diffLinesRemoved": {
+    "description": "What a version did, under its time in version history and in its title bar. When it did more, the other kinds follow in the short form, as in “2 lines removed, 1 removed”.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  "diffLinesChanged": "{count, plural, =1{Zmieniono 1 wiersz} few{Zmieniono {count} wiersze} many{Zmieniono {count} wierszy} other{Zmieniono {count} wiersza}}",
+  "@diffLinesChanged": {
+    "description": "What a version did, under its time in version history and in its title bar. When it did more, the other kinds follow in the short form, as in “2 lines changed, 1 removed”.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "diffShowUnchanged": "{count, plural, =1{Pokaż 1 niezmieniony wiersz} few{Pokaż {count} niezmienione wiersze} many{Pokaż {count} niezmienionych wierszy} other{Pokaż {count} niezmienionego wiersza}}",
+  "@diffShowUnchanged": {
+    "description": "Screen reader label of the button that shows hidden lines that didn’t change.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "4"
+      }
+    }
+  },
+  "diffUnchanged": "{count, plural, =1{1 niezmieniony wiersz} few{{count} niezmienione wiersze} many{{count} niezmienionych wierszy} other{{count} niezmienionego wiersza}}",
+  "@diffUnchanged": {
+    "description": "Small label standing in for lines that didn’t change between versions.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "4"
+      }
+    }
+  },
+  "diffAddedMark": "Dodano:",
+  "@diffAddedMark": {
+    "description": "Screen reader prefix before a line added in a version."
+  },
+  "diffRemovedMark": "Usunięto:",
+  "@diffRemovedMark": {
+    "description": "Screen reader prefix before a line removed in a version."
+  },
+  "diffChangedMark": "Zmieniono:",
+  "@diffChangedMark": {
+    "description": "Screen reader prefix before a line changed in a version."
+  },
+  "diffCheckedMark": "Odhaczone:",
+  "@diffCheckedMark": {
+    "description": "Screen reader prefix before a checked checklist item."
+  },
+  "diffUncheckedMark": "Nieodhaczone:",
+  "@diffUncheckedMark": {
+    "description": "Screen reader prefix before an unchecked checklist item."
+  },
+  "diffRemovedTitle": "Usunięty tytuł:",
+  "@diffRemovedTitle": {
+    "description": "Screen reader prefix before a title removed in a version."
+  },
+  "diffAddedTitle": "Dodany tytuł:",
+  "@diffAddedTitle": {
+    "description": "Screen reader prefix before a title added in a version."
+  },
+  "revisionNotSavedLead": "Niezapisane.",
+  "@revisionNotSavedLead": {
+    "description": "Bold lead of a warning on a version that couldn’t be saved."
+  },
+  "revisionNotSavedText": "Tej edycji nie zapisano, bo notatkę wcześniej zmieniono na innym urządzeniu. Przywróć ją lub skopiuj to, czego potrzebujesz.",
+  "@revisionNotSavedText": {
+    "description": "Follows the bold “Not saved.” on a version that couldn’t be saved."
+  },
+  "revisionAlreadyMatches": "Notatka jest już zgodna z tą wersją",
+  "@revisionAlreadyMatches": {
+    "description": "Toast when restoring a version whose text is the same as the note."
+  },
+  "revisionRestoreFailed": "Nie udało się przywrócić tej wersji",
+  "@revisionRestoreFailed": {
+    "description": "Toast when an earlier version couldn’t be restored."
+  },
+  "revisionRestoring": "Przywracanie…",
+  "@revisionRestoring": {
+    "description": "Text on the Restore button while an earlier version is restored."
+  },
+  "revisionBackToList": "Wróć do listy wersji",
+  "@revisionBackToList": {
+    "description": "Screen reader label of the back button on a version page."
+  },
+  "revisionNewer": "Nowsza wersja",
+  "@revisionNewer": {
+    "description": "Screen reader label of the up arrow that shows the next newer version."
+  },
+  "revisionOlder": "Starsza wersja",
+  "@revisionOlder": {
+    "description": "Screen reader label of the down arrow that shows the next older version."
+  },
+  "revisionPosition": "{index} z {count}",
+  "@revisionPosition": {
+    "description": "Which version is shown, such as “2 of 5”.",
+    "placeholders": {
+      "index": {
+        "type": "int",
+        "example": "2"
+      },
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "revisionGone": "Ta wersja nie jest już dostępna.",
+  "@revisionGone": {
+    "description": "Shown on a version page when that version was deleted."
+  },
+  "revisionSameAsNext": "Ten sam tekst co w następnej wersji.",
+  "@revisionSameAsNext": {
+    "description": "Shown above a version whose text matches the next newer version."
+  },
+  "revisionSameAsCurrent": "Ten sam tekst co w bieżącej wersji.",
+  "@revisionSameAsCurrent": {
+    "description": "Shown above a version whose text matches the note’s latest text."
+  },
+  "revisionEmpty": "Ta wersja jest pusta.",
+  "@revisionEmpty": {
+    "description": "Shown on a version page when that version has no text."
+  },
+  "shareFailed": "Nie udało się udostępnić: {name}",
+  "@shareFailed": {
+    "description": "Toast when sharing a note with a person failed.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Ada"
+      }
+    }
+  },
+  "shareAccessFor": "Dostęp: {name}",
+  "@shareAccessFor": {
+    "description": "Screen reader name of the menu that changes someone’s access.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Ada Lovelace"
+      }
+    }
+  },
+  "shareRevoked": "{name} nie ma już dostępu",
+  "@shareRevoked": {
+    "description": "Toast after a person was removed from a shared note, with an Undo button.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Ada"
+      }
+    }
+  },
+  "shareRevokeFailed": "Nie udało się odebrać dostępu: {name}",
+  "@shareRevokeFailed": {
+    "description": "Toast when removing a person from a shared note failed.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Ada"
+      }
+    }
+  },
+  "shareChangeFailed": "Nie udało się zmienić dostępu: {name}",
+  "@shareChangeFailed": {
+    "description": "Toast when changing a person’s access to a shared note failed.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Ada"
+      }
+    }
+  },
+  "shareSubtitle": "Dodane osoby zobaczą tę notatkę na swojej liście.",
+  "@shareSubtitle": {
+    "description": "Under the share sheet title."
+  },
+  "shareOffline": "Połącz się z internetem, aby udostępnić tę notatkę.",
+  "@shareOffline": {
+    "description": "Under the share sheet title while the phone is offline."
+  },
+  "shareSearchHint": "Dodaj osoby po nazwie lub e-mailu",
+  "@shareSearchHint": {
+    "description": "Hint inside the empty field of the share sheet that finds people."
+  },
+  "shareNoMatches": "Nikogo nie znaleziono. Można dodać tylko osoby z kontem na tym serwerze.",
+  "@shareNoMatches": {
+    "description": "Shown in the share sheet when the search finds no one."
+  },
+  "shareRecent": "Ostatnio udostępniane",
+  "@shareRecent": {
+    "description": "Section label in the share sheet for people the person shared with before."
+  },
+  "sharePeople": "Osoby",
+  "@sharePeople": {
+    "description": "Section label in the share sheet for people found by the search."
+  },
+  "shareAddPerson": "Dodaj: {name}",
+  "@shareAddPerson": {
+    "description": "Screen reader label of a person in the share search results.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Ada Lovelace"
+      }
+    }
+  },
+  "shareWithAccess": "Osoby z dostępem",
+  "@shareWithAccess": {
+    "description": "Section label in the share sheet for everyone who can see the note."
+  },
+  "shareYou": "{name} (Ty)",
+  "@shareYou": {
+    "description": "The person’s own name in the share sheet’s list of people.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Ada Lovelace"
+      }
+    }
+  },
+  "shareOwner": "Właściciel",
+  "@shareOwner": {
+    "description": "Noun beside the person’s own name in the share sheet: they own the note."
+  },
+  "shareChangeAccess": "{permission}. Zmień dostęp: {name}",
+  "@shareChangeAccess": {
+    "description": "Screen reader label of the access button, such as “Can edit. Change access for Ada Lovelace”.",
+    "placeholders": {
+      "permission": {
+        "type": "String",
+        "example": "Can edit"
+      },
+      "name": {
+        "type": "String",
+        "example": "Ada Lovelace"
+      }
+    }
+  },
+  "commonOffline": "Offline",
+  "@commonOffline": {
+    "description": "Small label on a picture that can’t load while the phone is offline."
+  },
+  "commonDeleteItem": "Usuń {name}",
+  "@commonDeleteItem": {
+    "description": "Screen reader label of the delete button on an attachment.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "photo.jpg"
+      }
+    }
+  },
+  "commonPosition": "{index} z {count}",
+  "@commonPosition": {
+    "description": "Which picture is shown, such as “2 of 5”.",
+    "placeholders": {
+      "index": {
+        "type": "int",
+        "example": "2"
+      },
+      "count": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "addToNote": "Dodaj do notatki",
+  "@addToNote": {
+    "description": "Title of the sheet with options to add a picture or audio to a note."
+  },
+  "addAudioFormats": "Anchor obsługuje dźwięk MP3, WAV, M4A, OGG i AAC",
+  "@addAudioFormats": {
+    "description": "Toast when the picked audio file is a type the app can’t play."
+  },
+  "addPhotoUnsupported": "Nie udało się dodać zdjęcia. Spróbuj formatu JPEG lub PNG.",
+  "@addPhotoUnsupported": {
+    "description": "Toast when the picked photo is in a format the phone couldn’t read or convert."
+  },
+  "addMicDenied": "Aby nagrywać, zezwól w Ustawieniach na dostęp do mikrofonu",
+  "@addMicDenied": {
+    "description": "Toast when recording is blocked because the app has no microphone permission."
+  },
+  "addTakePhoto": "Zrób zdjęcie",
+  "@addTakePhoto": {
+    "description": "Option that opens the camera to take a photo for the note."
+  },
+  "addChoosePhoto": "Wybierz zdjęcie",
+  "@addChoosePhoto": {
+    "description": "Option that picks a photo from the phone’s photo library to add to the note."
+  },
+  "addRecordAudio": "Nagraj dźwięk",
+  "@addRecordAudio": {
+    "description": "Option that starts recording a voice note."
+  },
+  "addAudioFile": "Plik audio",
+  "@addAudioFile": {
+    "description": "Noun: option that picks an audio file stored on the phone."
+  },
+  "recordingTitle": "Nagrywanie",
+  "@recordingTitle": {
+    "description": "Noun: title of the sheet while a voice note is being recorded."
+  },
+  "recordingHelp": "Mów normalnie. Nagranie zostanie na tym telefonie do czasu przesłania.",
+  "@recordingHelp": {
+    "description": "Under the title while a voice note is being recorded."
+  },
+  "recordingReviewTitle": "Twoje nagranie",
+  "@recordingReviewTitle": {
+    "description": "Title of the sheet after recording, where the person listens before keeping it."
+  },
+  "recordingReviewHelp": "{count, plural, =1{1 sekunda. Odsłuchaj, a potem zachowaj lub nagraj ponownie.} few{{count} sekundy. Odsłuchaj, a potem zachowaj lub nagraj ponownie.} many{{count} sekund. Odsłuchaj, a potem zachowaj lub nagraj ponownie.} other{{count} sekundy. Odsłuchaj, a potem zachowaj lub nagraj ponownie.}}",
+  "@recordingReviewHelp": {
+    "description": "Under the title after recording; {count} is the length in seconds.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "recordingStoppedAtLimit": "Zatrzymano po osiągnięciu maksymalnej długości. Odsłuchaj, a potem zachowaj lub nagraj ponownie.",
+  "@recordingStoppedAtLimit": {
+    "description": "Under the title after a recording stopped by itself at the longest length a note can hold, about 70 minutes."
+  },
+  "recordingElapsed": "Nagrywanie, {time}",
+  "@recordingElapsed": {
+    "description": "Screen reader text while recording. {time} is minutes and seconds, such as 0:12.",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "0:12"
+      }
+    }
+  },
+  "recordingStop": "Zatrzymaj",
+  "@recordingStop": {
+    "description": "Verb: button that ends the recording."
+  },
+  "recordingDiscard": "Odrzuć",
+  "@recordingDiscard": {
+    "description": "Button that throws away the recording without adding it to the note."
+  },
+  "recordingAgain": "Od nowa",
+  "@recordingAgain": {
+    "description": "Records the audio again. Keep it short, it shares a row with two other buttons."
+  },
+  "voiceOffline": "Ta notatka głosowa odtworzy się, gdy wrócisz online",
+  "@voiceOffline": {
+    "description": "Toast when the person plays a voice note that hasn’t downloaded while offline."
+  },
+  "voiceNote": "Notatka głosowa",
+  "@voiceNote": {
+    "description": "Name of an audio recording made in the app."
+  },
+  "voiceLoadFailed": "Nie udało się wczytać",
+  "@voiceLoadFailed": {
+    "description": "Short line on a voice note card when its audio couldn’t load."
+  },
+  "attachmentUploading": "Przesyłanie…",
+  "@attachmentUploading": {
+    "description": "Short line on a voice note or audio file card while it uploads."
+  },
+  "attachmentUploadFailed": "Nie udało się przesłać",
+  "@attachmentUploadFailed": {
+    "description": "Short line on a voice note or audio file card when the server didn’t take it. A Try again button sits under it."
+  },
+  "voicePosition": "Pozycja w {name}",
+  "@voicePosition": {
+    "description": "Screen reader name of the playback slider.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Voice note"
+      }
+    }
+  },
+  "pictureAllowPhotos": "Aby zapisywać obrazy, zezwól w Ustawieniach na dostęp do Zdjęć",
+  "@pictureAllowPhotos": {
+    "description": "Toast when saving a picture is blocked because the app has no Photos permission."
+  },
+  "pictureSaved": "Zapisano w Zdjęciach",
+  "@pictureSaved": {
+    "description": "Toast after a picture was saved to the phone’s photo library."
+  },
+  "pictureSaveFailed": "Nie udało się zapisać obrazu",
+  "@pictureSaveFailed": {
+    "description": "Toast when saving a picture to the phone’s photo library failed."
+  },
+  "pictureOffline": "Ten obraz pojawi się, gdy wrócisz online",
+  "@pictureOffline": {
+    "description": "Shown in the picture viewer when a picture can’t load while offline."
+  },
+  "pictureLoadFailed": "Nie udało się wczytać tego obrazu",
+  "@pictureLoadFailed": {
+    "description": "Shown in the picture viewer when a picture didn’t download while online, above a Try again button."
+  },
+  "pictureSaveToPhotos": "Zapisz w Zdjęciach",
+  "@pictureSaveToPhotos": {
+    "description": "Screen reader label of the download button in the picture viewer."
+  },
+  "attachmentRetry": "Spróbuj ponownie, {name}",
+  "@attachmentRetry": {
+    "description": "Screen reader label of the retry button on a picture, voice note or audio file that didn’t upload or download.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "photo.jpg"
+      }
+    }
+  },
+  "pictureOpen": "{name}, otwórz",
+  "@pictureOpen": {
+    "description": "Screen reader label of a picture in a note.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "photo.jpg"
+      }
+    }
+  },
+  "groupPinned": "Przypięte",
+  "@groupPinned": {
+    "description": "Heading of the pinned notes."
+  },
+  "groupOthers": "Pozostałe",
+  "@groupOthers": {
+    "description": "Heading of the notes that aren’t pinned."
+  },
+  "groupArchived": "Zarchiwizowane",
+  "@groupArchived": {
+    "description": "Heading of the archived notes listed below the others in search results and on a tag's page, with their count. On a tag's page it can be tapped to show or hide them."
+  },
+  "noteBackground": "Tło",
+  "@noteBackground": {
+    "description": "The note’s color or pattern."
+  },
+  "notePattern": "Wzór",
+  "@notePattern": {
+    "description": "Section label for note backgrounds with a repeating pattern."
+  },
+  "noteColorDefault": "Domyślny",
+  "@noteColorDefault": {
+    "description": "The note background with no color."
+  },
+  "patternDots": "Kropki",
+  "@patternDots": {
+    "description": "Note background pattern made of small dots."
+  },
+  "patternGrid": "Siatka",
+  "@patternGrid": {
+    "description": "Note background pattern of squares, like graph paper."
+  },
+  "patternLines": "Linie",
+  "@patternLines": {
+    "description": "Note background pattern of lines, like ruled paper."
+  },
+  "patternWaves": "Fale",
+  "@patternWaves": {
+    "description": "Note background pattern of wavy lines."
+  },
+  "patternGroceries": "Zakupy",
+  "@patternGroceries": {
+    "description": "Note background pattern of small shopping bag drawings."
+  },
+  "patternMusic": "Muzyka",
+  "@patternMusic": {
+    "description": "Note background pattern of small music note drawings."
+  },
+  "patternTravel": "Podróże",
+  "@patternTravel": {
+    "description": "Note background pattern of small airplane drawings."
+  },
+  "patternCode": "Kod",
+  "@patternCode": {
+    "description": "Note background pattern of small computer code symbols."
+  },
+  "viewLayout": "Układ",
+  "@viewLayout": {
+    "description": "Section label in the view options sheet for how notes are arranged."
+  },
+  "viewMasonry": "Kafelki",
+  "@viewMasonry": {
+    "description": "A layout where cards of different heights stack in columns."
+  },
+  "viewGrid": "Siatka",
+  "@viewGrid": {
+    "description": "Layout with cards of equal size in columns. Short: one of three tabs in a row."
+  },
+  "viewList": "Lista",
+  "@viewList": {
+    "description": "Layout with one note per row. Short: one of three tabs in a row."
+  },
+  "viewSortBy": "Sortuj według",
+  "@viewSortBy": {
+    "description": "Section label in the view options sheet for what decides the note order."
+  },
+  "viewDateEdited": "Data edycji",
+  "@viewDateEdited": {
+    "description": "Sort option: orders notes by when they last changed."
+  },
+  "viewDateCreated": "Data utworzenia",
+  "@viewDateCreated": {
+    "description": "Sort option: orders notes by when they were made."
+  },
+  "viewTitle": "Tytuł",
+  "@viewTitle": {
+    "description": "Sort option: orders notes alphabetically by their title."
+  },
+  "viewAtoZ": "A–Z",
+  "@viewAtoZ": {
+    "description": "Sort direction for titles, alphabetical. Short: one of two tabs in a row."
+  },
+  "viewZtoA": "Z–A",
+  "@viewZtoA": {
+    "description": "Sort direction for titles, reverse alphabetical. Short: one of two tabs in a row."
+  },
+  "viewNewestFirst": "Najnowsze",
+  "@viewNewestFirst": {
+    "description": "Sort direction for dates, latest first. Short: one of two tabs in a row."
+  },
+  "viewOldestFirst": "Najstarsze",
+  "@viewOldestFirst": {
+    "description": "Sort direction for dates, earliest first. Short: one of two tabs in a row."
+  },
+  "noteUnsynced": "Zmiany jeszcze niezsynchronizowane",
+  "@noteUnsynced": {
+    "description": "Screen reader label of the mark on a note that has changes only on this phone."
+  },
+  "noteOnThisPhone": "Na tym telefonie",
+  "@noteOnThisPhone": {
+    "description": "Short label in the note’s top bar while its changes haven’t synced yet."
+  },
+  "noteGone": "Ta notatka nie jest już dostępna",
+  "@noteGone": {
+    "description": "Toast when the open note was deleted or unshared elsewhere."
+  },
+  "reminderRemoved": "Usunięto przypomnienie",
+  "@reminderRemoved": {
+    "description": "Toast after a note’s reminder was removed, with an Undo button."
+  },
+  "versionRestored": "Przywrócono wersję",
+  "@versionRestored": {
+    "description": "Toast after an earlier version of the note was restored, with an Undo button."
+  },
+  "attachmentPictureAdded": "Dodano obraz",
+  "@attachmentPictureAdded": {
+    "description": "Toast after a picture was added to a note."
+  },
+  "attachmentVoiceAdded": "Dodano notatkę głosową",
+  "@attachmentVoiceAdded": {
+    "description": "Toast after a voice note recorded in the app was added to a note."
+  },
+  "attachmentPictureAddedOffline": "Dodano obraz. Zostanie przesłany, gdy wrócisz online.",
+  "@attachmentPictureAddedOffline": {
+    "description": "Toast after a picture was added to a note while offline."
+  },
+  "attachmentVoiceAddedOffline": "Dodano notatkę głosową. Zostanie przesłana, gdy wrócisz online.",
+  "@attachmentVoiceAddedOffline": {
+    "description": "Toast after a voice note recorded in the app was added to a note while offline."
+  },
+  "attachmentPictureAddFailed": "Nie udało się dodać obrazu",
+  "@attachmentPictureAddFailed": {
+    "description": "Toast when a picture couldn’t be added to a note."
+  },
+  "attachmentVoiceAddFailed": "Nie udało się dodać notatki głosowej",
+  "@attachmentVoiceAddFailed": {
+    "description": "Toast when a voice note recorded in the app couldn’t be added to a note."
+  },
+  "attachmentAudioAdded": "Dodano plik audio",
+  "@attachmentAudioAdded": {
+    "description": "Toast after an audio file from the phone was added to a note."
+  },
+  "attachmentAudioAddedOffline": "Dodano plik audio. Zostanie przesłany, gdy wrócisz online.",
+  "@attachmentAudioAddedOffline": {
+    "description": "Toast after an audio file from the phone was added to a note while offline."
+  },
+  "attachmentAudioAddFailed": "Nie udało się dodać pliku audio",
+  "@attachmentAudioAddFailed": {
+    "description": "Toast when an audio file from the phone couldn’t be added to a note."
+  },
+  "attachmentTooBig": "Nie można dodać plików większych niż 50 MB.",
+  "@attachmentTooBig": {
+    "description": "Error toast when a picture, voice note or audio file is bigger than the server takes, so it isn’t added to the note."
+  },
+  "attachmentAudioDeleted": "Usunięto plik audio",
+  "@attachmentAudioDeleted": {
+    "description": "Toast after an audio file was removed from a note, with an Undo button."
+  },
+  "audioFileOffline": "Ten plik audio odtworzy się, gdy wrócisz online",
+  "@audioFileOffline": {
+    "description": "Toast when the person plays an audio file that hasn’t downloaded while offline."
+  },
+  "noteTitleHint": "Tytuł",
+  "@noteTitleHint": {
+    "description": "Placeholder of the note title."
+  },
+  "viewOrder": "Kolejność",
+  "@viewOrder": {
+    "description": "Section label in the view options sheet for the sort direction."
+  },
+  "editorDragHint": "Przeciągnij, aby zmienić kolejność",
+  "@editorDragHint": {
+    "description": "Spoken hint on a checklist item that can be dragged."
+  },
+  "slashMenuLabel": "Wstaw",
+  "@slashMenuLabel": {
+    "description": "Spoken name of the slash menu."
+  },
+  "slashNoResults": "Brak wyników",
+  "@slashNoResults": {
+    "description": "Shown in the slash menu when nothing matches."
+  },
+  "noteColor": "Kolor",
+  "@noteColor": {
+    "description": "Section label for note background colors."
+  },
+  "cardChecked": "{count, plural, =1{Ukończone: 1} other{Ukończone: {count}}}",
+  "@cardChecked": {
+    "description": "Line on a note card that stands in for the checked items of a checklist.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+  "cardAllChecked": "{count, plural, =1{Ukończone wszystkie: 1} other{Ukończone wszystkie: {count}}}",
+  "@cardAllChecked": {
+    "description": "Line on a note card when every item of a checklist is checked.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "4"
+      }
+    }
+  },
+  "shareSheetTitle": "Nowa notatka",
+  "@shareSheetTitle": {
+    "description": "Title of the sheet that opens over another app when something is shared to Anchor; it names the note the sheet makes."
+  },
+  "shareTag": "Tag {name}",
+  "@shareTag": {
+    "description": "Spoken label of a tag in the share sheet; tapping it adds the tag to the new note or takes it off.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Recipes"
+      }
+    }
+  },
+  "shareSignIn": "Zaloguj się do Anchor, aby zapisać udostępniane treści.",
+  "@shareSignIn": {
+    "description": "Shown in the sheet that opens when something is shared to Anchor from another app while no one is signed in."
+  },
+  "shareOpenApp": "Otwórz Anchor",
+  "@shareOpenApp": {
+    "description": "Button in that sheet, beside Cancel, that opens the app to sign in."
+  },
+  "shareNothing": "Nie ma tu nic, co Anchor mógłby zapisać.",
+  "@shareNothing": {
+    "description": "Shown in the share sheet when what another app shared has nothing Anchor can keep."
+  },
+  "shareNotAdded": "{count, plural, =1{Nie udało się dodać 1 pliku.} other{Nie udało się dodać {count} plików.}}",
+  "@shareNotAdded": {
+    "description": "Shown below the new note in the share sheet when some shared files can’t come in, for mixed or unknown reasons.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "shareUnsupported": "{count, plural, =1{Nie można dodać 1 pliku. Anchor dodaje obrazy i dźwięk.} other{Nie można dodać {count} plików. Anchor dodaje obrazy i dźwięk.}}",
+  "@shareUnsupported": {
+    "description": "Shown below the new note in the share sheet when shared files are of a kind Anchor doesn’t keep, such as a video or a PDF.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "shareTooBig": "{count, plural, =1{1 plik ma ponad 50 MB, więc nie można go dodać.} few{{count} pliki mają ponad 50 MB, więc nie można ich dodać.} many{{count} plików ma ponad 50 MB, więc nie można ich dodać.} other{{count} pliku ma ponad 50 MB, więc nie można ich dodać.}}",
+  "@shareTooBig": {
+    "description": "Shown below the new note in the share sheet when shared files are larger than a note’s file limit.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "shareOverLimit": "Dodawanych jest tylko pierwszych 20 plików.",
+  "@shareOverLimit": {
+    "description": "Shown below the new note in the share sheet when more than 20 files were shared at once."
+  },
+  "shareRemoveItem": "Usuń {name}",
+  "@shareRemoveItem": {
+    "description": "Spoken label of the small x on a picture or audio file in the share sheet; it leaves that file out of the new note.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "IMG_2041.jpg"
+      }
+    }
+  },
+  "widgetNotesName": "Notatki",
+  "@widgetNotesName": {
+    "description": "Home screen widget gallery: name of the widget that shows notes as cards. Short."
+  },
+  "widgetNotesDescription": "Notatki jako karty: wszystkie, przypięte lub z jednym tagiem.",
+  "@widgetNotesDescription": {
+    "description": "Home screen widget gallery: the sentence under the Notes widget’s name."
+  },
+  "widgetNoteName": "Notatka",
+  "@widgetNoteName": {
+    "description": "Home screen widget gallery: name of the widget that shows one note. Also the name of the setting that picks the note. Short noun."
+  },
+  "widgetNoteDescription": "Jedna notatka na ekranie głównym, z listą zadań do odhaczania.",
+  "@widgetNoteDescription": {
+    "description": "Home screen widget gallery: the sentence under the Note widget’s name."
+  },
+  "widgetCaptureName": "Szybka notatka",
+  "@widgetCaptureName": {
+    "description": "Home screen widget gallery: name of the widget with buttons that start a note, checklist, photo or recording. Short noun phrase."
+  },
+  "widgetCaptureDescription": "Napisz notatkę, zacznij listę zadań, zrób zdjęcie lub nagraj notatkę głosową jednym stuknięciem.",
+  "@widgetCaptureDescription": {
+    "description": "Home screen widget gallery: the sentence under the Quick capture widget’s name."
+  },
+  "widgetRemindersName": "Przypomnienia",
+  "@widgetRemindersName": {
+    "description": "Home screen widget gallery: name of the widget that lists upcoming reminders. Short."
+  },
+  "widgetRemindersDescription": "Najbliższe przypomnienia, każde w kolorze swojej notatki.",
+  "@widgetRemindersDescription": {
+    "description": "Home screen widget gallery: the sentence under the Reminders widget’s name."
+  },
+  "widgetCaptureNote": "Notatka",
+  "@widgetCaptureNote": {
+    "description": "Home screen widget: label under the button that starts a new note. Short: a small tile."
+  },
+  "widgetCapturePhoto": "Zdjęcie",
+  "@widgetCapturePhoto": {
+    "description": "Home screen widget: label under the button that opens the camera for a new note. Short: a small tile."
+  },
+  "widgetCaptureVoice": "Głos",
+  "@widgetCaptureVoice": {
+    "description": "Home screen widget: label under the button that starts recording a voice note. Short: a small tile."
+  },
+  "widgetItemsLeft": "Pozostało: {count}",
+  "@widgetItemsLeft": {
+    "description": "Home screen widget: how many checklist items are not ticked yet, next to the note’s title. Short.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "8"
+      }
+    }
+  },
+  "widgetItemsChecked": "Odhaczone: {count}",
+  "@widgetItemsChecked": {
+    "description": "Home screen widget: how many ticked items are folded away at the end of a checklist. Short.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "8"
+      }
+    }
+  },
+  "widgetMore": "Jeszcze {count}",
+  "@widgetMore": {
+    "description": "Home screen widget: how many more items or reminders there are than the widget shows. Short.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "8"
+      }
+    }
+  },
+  "widgetSignedOut": "Zaloguj się, aby zobaczyć notatki",
+  "@widgetSignedOut": {
+    "description": "Home screen widget: shown when nobody is signed in to the app. A button that opens the app follows."
+  },
+  "widgetEmpty": "Nie masz jeszcze notatek",
+  "@widgetEmpty": {
+    "description": "Home screen widget: heading shown when there are no notes to show."
+  },
+  "widgetEmptyHint": "Stuknij +, aby napisać pierwszą.",
+  "@widgetEmptyHint": {
+    "description": "Home screen widget: line under “No notes yet”. Keep the + sign: it is the button that starts a note."
+  },
+  "widgetNoteGone": "Ta notatka jest niedostępna",
+  "@widgetNoteGone": {
+    "description": "Home screen widget: heading when the note the widget shows was deleted, archived or is no longer shared with the person."
+  },
+  "widgetPickAnotherIos": "Dotknij i przytrzymaj, aby wybrać inną notatkę.",
+  "@widgetPickAnotherIos": {
+    "description": "Home screen widget on iPhone: line under “This note is gone”, telling how to edit the widget."
+  },
+  "widgetPickAnother": "Stuknij, aby wybrać inną notatkę.",
+  "@widgetPickAnother": {
+    "description": "Home screen widget on Android: line under “This note is gone”; tapping opens the note picker."
+  },
+  "widgetViewOnly": "Tylko podgląd",
+  "@widgetViewOnly": {
+    "description": "Home screen widget: small label on a note shared with you that you can’t change, so its checklist can’t be ticked. Short."
+  },
+  "widgetNoReminders": "Brak nadchodzących przypomnień",
+  "@widgetNoReminders": {
+    "description": "Home screen widget: shown when no reminder is set for the next weeks."
+  },
+  "widgetAddItem": "Dodaj element",
+  "@widgetAddItem": {
+    "description": "Home screen widget: spoken label of the + button that opens the note with a new checklist item. Verb phrase."
+  },
+  "widgetShow": "Pokaż",
+  "@widgetShow": {
+    "description": "Home screen widget settings: name of the setting that picks which notes the Notes widget shows. Short."
+  },
+  "widgetShowAll": "Wszystkie notatki",
+  "@widgetShowAll": {
+    "description": "Home screen widget settings: choice for “Show”: every note."
+  },
+  "widgetShowPinned": "Przypięte notatki",
+  "@widgetShowPinned": {
+    "description": "Home screen widget settings: choice for “Show”: only pinned notes."
+  },
+  "widgetShowTag": "Notatki z tagiem",
+  "@widgetShowTag": {
+    "description": "Home screen widget settings: choice for “Show”: the notes with one tag, picked next."
+  },
+  "widgetTag": "Tag",
+  "@widgetTag": {
+    "description": "Home screen widget settings: name of the setting that picks the tag. Short noun."
+  },
+  "widgetChooseNotes": "Wybierz, co pokazuje widżet",
+  "@widgetChooseNotes": {
+    "description": "Home screen widget on iPhone: title of the settings that pick what the Notes widget shows."
+  },
+  "widgetChooseNote": "Wybierz notatkę",
+  "@widgetChooseNote": {
+    "description": "Home screen widget: title of the list that picks the note a widget shows."
+  },
+  "widgetTickItem": "Odhacz element",
+  "@widgetTickItem": {
+    "description": "Home screen widget on iPhone: name of the action that checks or unchecks a checklist item. Verb phrase."
+  },
+  "widgetNewChecklist": "Nowa lista zadań",
+  "@widgetNewChecklist": {
+    "description": "Home screen widget on iPhone: Control Center button that starts a note with a checklist. Short."
+  },
+  "widgetRecordVoiceNote": "Nagraj notatkę głosową",
+  "@widgetRecordVoiceNote": {
+    "description": "Home screen widget on iPhone: Control Center button that starts recording a voice note. Verb phrase."
+  },
+  "widgetSetupNoteHint": "Widoczna na ekranie głównym.",
+  "@widgetSetupNoteHint": {
+    "description": "Home screen widget on Android: line under “Choose a note” in the sheet that picks the widget’s note."
+  },
+  "widgetSetupNotesTitle": "Widżet notatek",
+  "@widgetSetupNotesTitle": {
+    "description": "Home screen widget on Android: title of the sheet that changes what the Notes widget shows."
+  },
+  "widgetShowAllHint": "W tej samej kolejności co na liście",
+  "@widgetShowAllHint": {
+    "description": "Home screen widget on Android: line under “All notes” in the widget’s settings."
+  },
+  "widgetShowPinnedHint": "Tylko przypięte notatki",
+  "@widgetShowPinnedHint": {
+    "description": "Home screen widget on Android: line under “Pinned notes” in the widget’s settings."
+  },
+  "widgetShowTagHint": "Tylko notatki z tym tagiem",
+  "@widgetShowTagHint": {
+    "description": "Home screen widget on Android: line under “Notes with a tag” in the widget’s settings. “That tag” is the one picked in the row under it. Keep it to one short line."
+  },
+  "widgetNoTags": "Nie masz jeszcze tagów.",
+  "@widgetNoTags": {
+    "description": "Home screen widget on Android: shown under “Notes with a tag” when there are no tags to choose."
+  },
+  "widgetNotLoaded": "Tutaj pojawią się notatki",
+  "@widgetNotLoaded": {
+    "description": "Home screen widget: shown until the app has been opened once since it was installed or updated, so the widget has nothing to show yet. A button that opens the app follows."
+  },
+  "widgetNoPinned": "Brak przypiętych notatek",
+  "@widgetNoPinned": {
+    "description": "Home screen widget: heading when the widget shows pinned notes and none are pinned."
+  },
+  "widgetNoPinnedHint": "Przypnij notatkę, aby zobaczyć ją tutaj.",
+  "@widgetNoPinnedHint": {
+    "description": "Home screen widget: line under “No pinned notes”."
+  },
+  "widgetNoTagged": "Brak notatek z tym tagiem",
+  "@widgetNoTagged": {
+    "description": "Home screen widget: heading when the widget shows one tag and no note has it. The tag's name is shown above."
+  },
+  "widgetChecked": "Odhaczone",
+  "@widgetChecked": {
+    "description": "Home screen widget: read by screen readers after a checklist item that is checked."
+  },
+  "widgetNotChecked": "Nieodhaczone",
+  "@widgetNotChecked": {
+    "description": "Home screen widget: read by screen readers after a checklist item that is not checked."
+  },
+  "nativeCameraUse": "Anchor używa aparatu do robienia zdjęć do notatek i zdjęcia profilowego.",
+  "@nativeCameraUse": {
+    "description": "iPhone permission prompt: why the app asks for the camera. Starts with the app's name."
+  },
+  "nativeMicrophoneUse": "Anchor używa mikrofonu do nagrywania notatek głosowych.",
+  "@nativeMicrophoneUse": {
+    "description": "iPhone permission prompt: why the app asks for the microphone."
+  },
+  "nativePhotoLibraryUse": "Anchor używa biblioteki zdjęć, aby dodawać obrazy do notatek i wybierać zdjęcie profilowe.",
+  "@nativePhotoLibraryUse": {
+    "description": "iPhone permission prompt: why the app asks to read the photo library."
+  },
+  "nativePhotoLibraryAddUse": "Anchor zapisuje obrazy z notatek w bibliotece zdjęć.",
+  "@nativePhotoLibraryAddUse": {
+    "description": "iPhone permission prompt: why the app asks to add photos to the library."
+  },
+  "nativeMusicUse": "Anchor używa biblioteki muzyki, aby dodawać pliki audio do notatek.",
+  "@nativeMusicUse": {
+    "description": "iPhone permission prompt: why the app asks for the music library."
+  },
+  "nativeLocalNetworkUse": "Anchor łączy się z serwerem, gdy jest on w Twojej sieci lokalnej.",
+  "@nativeLocalNetworkUse": {
+    "description": "iPhone permission prompt: why the app asks to use the local network."
+  },
+  "settingsLanguage": "Język",
+  "@settingsLanguage": {
+    "description": "Settings row that opens the phone's page for choosing the app's language. Noun. Short."
+  },
+  "languageName": "Polski",
+  "@languageName": {
+    "description": "The name of this language, written the way people who speak it write it, such as Deutsch or Español. Shown in Settings next to Language."
+  },
+  "sentenceSeparator": ". ",
+  "@sentenceSeparator": {
+    "description": "Goes between two sentences read one after the other, such as a note card's title and its text for a screen reader. Keep the space if your language uses one."
+  },
+  "listSeparator": ", ",
+  "@listSeparator": {
+    "description": "Goes between the items of a list, such as \"3 lines added, 1 removed\". Keep the space if your language uses one."
+  },
+  "detailSeparator": " · ",
+  "@detailSeparator": {
+    "description": "Goes between short details shown on one line, such as a person's name and a count of changes. Keep the spaces if your language uses them."
+  }
+}
